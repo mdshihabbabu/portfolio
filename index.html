@@ -336,14 +336,23 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:7
 </div></section>
 
 <style>
-#work{padding:0}
-.hz{position:relative}
-.hz .stick{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:flex;flex-direction:column;justify-content:center;gap:34px}
+#work{padding:110px 0 100px;overflow:hidden}
+.hz .stick{display:flex;flex-direction:column;gap:24px}
 .workhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px}
 .chips{display:flex;flex-wrap:wrap;gap:10px}
 .chips button{font:700 14px Manrope,sans-serif;min-height:44px;padding:0 18px;border-radius:99px;border:1.5px solid var(--line);background:#fff;color:var(--mute);cursor:pointer;transition:all .3s}
 .chips button.on{background:var(--ink);border-color:var(--ink);color:var(--lime)}
-.track{display:flex;gap:20px;padding:10px 20px 10px max(20px,calc((100vw - 1200px)/2));will-change:transform}
+.track{display:flex;gap:20px;padding:14px max(20px,calc((100vw - 1200px)/2)) 56px;margin-bottom:-36px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;overscroll-behavior-x:contain}
+.track::-webkit-scrollbar{display:none}
+.track:focus-visible{outline:3px solid var(--blue);outline-offset:-3px;border-radius:24px}
+.wnav{display:flex;align-items:center;gap:18px}
+.wnav .prog{flex:1;margin:0}
+.wnav span{font-size:14px;color:var(--mute)}
+.wnav button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--ink);background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer;transition:background .25s,color .25s,opacity .25s}
+.wnav button:hover{background:var(--ink);color:#fff}
+.wnav button:disabled{opacity:.3;cursor:default;background:transparent;color:var(--ink)}
+.wnav button:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+@media(hover:none){.track{scroll-snap-type:x proximity;scroll-padding-left:20px}.job{scroll-snap-align:start}}
 .job{flex:none;width:min(380px,82vw);min-height:300px;padding:28px;display:flex;flex-direction:column;transform-style:preserve-3d;transition:transform .25s ease-out,opacity .4s}
 .job.hide{display:none}
 .job .top{display:flex;justify-content:space-between;gap:12px;font-size:13px;color:var(--mute)}
@@ -354,7 +363,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:7
 .job .n{margin-top:auto;padding-top:18px;font:900 44px/1 Archivo,sans-serif;color:var(--line)}
 .prog{height:3px;background:var(--line);border-radius:3px;overflow:hidden;margin:0 20px}
 .prog i{display:block;height:100%;width:0;background:var(--blue)}
-@media(max-width:860px){.hz .stick{position:static;height:auto;padding:100px 0}.track{flex-direction:column;padding:0 20px;transform:none!important}.job{width:100%}.prog{display:none}}
+@media(max-width:860px){.wnav span{display:none}}
 </style>
 <section id="work" class="hz">
   <div class="stick">
@@ -364,8 +373,9 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:7
         <button class="on" data-f="all" aria-pressed="true">All</button><button data-f="intl" aria-pressed="false">International</button><button data-f="lead" aria-pressed="false">Leadership</button><button data-f="qual" aria-pressed="false">Qualitative</button><button data-f="survey" aria-pressed="false">Surveys</button><button data-f="ra" aria-pressed="false">Research assistant</button>
       </div>
     </div>
-    <div class="track" id="track"></div>
-    <div class="wrap" style="width:100%"><div class="prog"><i id="prog"></i></div></div>
+    <div class="track" id="track" tabindex="0" role="region" aria-label="Projects, scroll sideways"></div>
+    <div class="wrap wnav" style="width:100%"><div class="prog"><i id="prog"></i></div><span>Scroll over the cards</span>
+      <button type="button" id="wprev" aria-label="Previous projects"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" id="wnext" aria-label="Next projects"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
   </div>
 </section>
 
@@ -726,34 +736,37 @@ tilt(document.getElementById('tilt'), 18);
 { const bf = document.getElementById('bframe'); if (!reduce) { bf.addEventListener('pointermove', e => { if (e.pointerType !== 'mouse') return; const r = bf.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height; bf.style.transform = `rotateY(${(x - .5) * 16}deg) rotateX(${(.5 - y) * 12}deg)`; }); bf.addEventListener('pointerleave', () => bf.style.transform = ''); } }
 track.querySelectorAll('.job').forEach(c => tilt(c, 12));
 
-/* ---------- horizontal work scroll ---------- */
-const work = document.getElementById('work'), prog = document.getElementById('prog');
-const wide = () => innerWidth > 860;
-const sizeWork = () => {
-  if (!wide()) { work.style.height = ''; track.style.transform = ''; return; }
-  const extra = Math.max(0, track.scrollWidth - innerWidth);
-  work.style.height = (innerHeight + extra) + 'px';
-};
-const moveWork = () => {
-  if (!wide()) return;
-  const r = work.getBoundingClientRect(), extra = Math.max(0, track.scrollWidth - innerWidth);
-  const k = Math.min(1, Math.max(0, -r.top / Math.max(1, work.offsetHeight - innerHeight)));
-  track.style.transform = `translateX(${-k * extra}px)`; prog.style.width = k * 100 + '%';
-};
+/* ---------- projects: the wheel moves the cards only while the cursor is over them ---------- */
+const prog = document.getElementById('prog'), wprev = document.getElementById('wprev'), wnext = document.getElementById('wnext');
+const wMax = () => Math.max(0, track.scrollWidth - track.clientWidth);
+let wTo = 0, wRun = false, wLast = 0;
+const showWork = () => { const m = wMax(), x = track.scrollLeft; prog.style.width = (m ? Math.max(4, x / m * 100) : 100) + '%'; wprev.disabled = x < 4; wnext.disabled = x > m - 4; };
+const wStep = () => { const d = wTo - track.scrollLeft; if (Math.abs(d) < 1.5 || reduce) { track.scrollLeft = wTo; wRun = false; return; } track.scrollLeft += d > 0 ? Math.max(1, d * .16) : Math.min(-1, d * .16); requestAnimationFrame(wStep); };
+const wGo = x => { wTo = Math.min(wMax(), Math.max(0, x)); if (!wRun) { wRun = true; requestAnimationFrame(wStep); } };
+track.addEventListener('wheel', e => {
+  if (e.ctrlKey || e.shiftKey || Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
+  const r = track.getBoundingClientRect(), m = wMax(), at = wRun ? wTo : track.scrollLeft, now = performance.now();
+  if (r.top < 60 || r.bottom - 50 > innerHeight || !m) return;            /* cards not fully in view yet: let the page scroll */
+  const done = e.deltaY > 0 ? at >= m - 2 : at <= 2;
+  if (done) { if (now - wLast < 320) { wLast = now; e.preventDefault(); } return; }   /* last card reached: a short stop, then the page goes on */
+  e.preventDefault(); wLast = now;
+  const px = e.deltaMode === 1 ? e.deltaY * 33 : e.deltaMode === 2 ? e.deltaY * 400 : e.deltaY, wheel = e.deltaMode || Math.abs(px) >= 50;
+  wGo(at + (wheel ? Math.sign(px) * Math.min(800, Math.abs(px) * 4) : px * 2));
+}, {passive: false});
+wprev.addEventListener('click', () => wGo((wRun ? wTo : track.scrollLeft) - 800));
+wnext.addEventListener('click', () => wGo((wRun ? wTo : track.scrollLeft) + 800));
+track.addEventListener('scroll', showWork, {passive: true});
 document.querySelectorAll('.chips button').forEach(btn => btn.addEventListener('click', () => {
   document.querySelectorAll('.chips button').forEach(b => { b.classList.toggle('on', b === btn); b.setAttribute('aria-pressed', b === btn); });
   const f = btn.dataset.f;
   track.querySelectorAll('.job').forEach(c => c.classList.toggle('hide', f !== 'all' && !c.dataset.f.split(' ').includes(f)));
-  sizeWork(); moveWork();
+  wRun = false; wTo = 0; track.scrollLeft = 0; showWork();
 }));
-addEventListener('resize', () => { sizeWork(); moveWork(); });
-document.fonts && document.fonts.ready.then(() => { sizeWork(); moveWork(); });
-sizeWork();
+addEventListener('resize', showWork); showWork();
 addEventListener('scroll', () => {
   nav.classList.toggle('solid', scrollY > 30);
   const h = document.documentElement.scrollHeight - innerHeight;
   bar.style.width = (h > 0 ? scrollY / h * 100 : 0) + '%';
-  moveWork();
 }, {passive: true});
 
 /* ---------- quote: words light up while scrolling ---------- */
