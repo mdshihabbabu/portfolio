@@ -1,505 +1,1160 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MD Shihab Babu | Sociologist & Researcher</title>
-    
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400;1,700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600;1,700&display=swap" rel="stylesheet">
-    
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    
-    <!-- Lucide Icons CDN -->
-    <script src="https://unpkg.com/lucide@latest"></script>
-
-    <!-- Tailwind Configuration -->
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Plus Jakarta Sans', 'sans-serif'],
-                        serif: ['Lora', 'serif'],
-                    }
-                }
-            }
-        }
-    </script>
-
-    <!-- Custom CSS for Animations and Scrollbar -->
-    <style>
-        html { scroll-behavior: smooth; }
-        body { background-color: #fcfcf9; }
-        
-        /* Custom Scrollbar */
-        ::-webkit-scrollbar { width: 5px; }
-        ::-webkit-scrollbar-track { background: #fcfcf9; }
-        ::-webkit-scrollbar-thumb { background: #14b8a6; border-radius: 10px; }
-
-        /* Scroll Reveal Animations */
-        .reveal {
-            opacity: 0;
-            transform: translateY(30px);
-            transition: all 1.2s cubic-bezier(0.2, 0.8, 0.2, 1);
-        }
-        .reveal.active {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        /* Accordion Animations */
-        .accordion-content {
-            max-height: 0;
-            opacity: 0;
-            overflow: hidden;
-            transition: all 0.7s ease-in-out;
-        }
-        .accordion-content.open {
-            max-height: 1000px; /* Arbitrary large number to allow content to expand */
-            opacity: 1;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Md Shihab Babu — Portfolio</title>
+<meta name="description" content="Md Shihab Babu, junior researcher in Bangladesh. Qualitative research, fieldwork and surveys with local and international teams.">
+<meta property="og:title" content="Md Shihab Babu — Junior Researcher">
+<meta property="og:description" content="Qualitative research, fieldwork and surveys with local and international teams in Bangladesh.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mdshihabbabu.github.io/portfolio/">
+<meta property="og:image" content="https://mdshihabbabu.github.io/portfolio/photo.jpg">
+<link rel="canonical" href="https://mdshihabbabu.github.io/portfolio/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#F4F6FB;--card:rgba(255,255,255,.72);--line:#DCE2F0;--ink:#0D1426;--mute:#55607A;--blue:#2F5BFF;--lime:#C6F432;--mint:#19D3A2;--coral:#FF6A3D}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;line-height:1.02;margin:0;letter-spacing:-.02em}
+h2{font-size:clamp(36px,6vw,72px);font-weight:900;text-transform:uppercase}
+h2 mark{background:var(--lime);color:var(--ink);padding:0 .12em}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+section{position:relative;padding:120px 0}
+.kicker{display:inline-flex;align-items:center;gap:10px;color:var(--blue);font-weight:700;font-size:14px;margin-bottom:18px}
+.kicker::before{content:"";width:28px;height:2px;background:var(--blue)}
+.glass{background:var(--card);border:1px solid rgba(255,255,255,.9);box-shadow:0 1px 0 var(--line),0 30px 60px -40px rgba(47,91,255,.35);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-radius:24px}
+.reveal{opacity:0;transform:perspective(900px) rotateX(16deg) translateY(60px);transform-origin:50% 100%;transition:opacity 1s cubic-bezier(.2,.8,.2,1),transform 1s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
 </head>
-<body class="text-[#1e293b] font-sans selection:bg-teal-100 overflow-x-hidden relative">
+<body>
 
-    <!-- Soft Background Accents -->
-    <div class="fixed inset-0 z-0 overflow-hidden pointer-events-none">
-        <div class="absolute top-[-10%] right-[-10%] w-[50%] h-[50%] bg-teal-500/5 blur-[120px] rounded-full"></div>
-        <div class="absolute bottom-[-10%] left-[-10%] w-[50%] h-[50%] bg-indigo-500/5 blur-[120px] rounded-full"></div>
+<style>
+#bar{position:fixed;top:0;left:0;height:4px;width:0;background:var(--blue);z-index:90}
+nav{position:fixed;inset:0 0 auto;z-index:80;transition:background .4s}
+nav.solid{background:rgba(244,246,251,.8);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.logo{font:900 20px Archivo,sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px;text-transform:uppercase}
+.logo i{width:36px;height:36px;border-radius:10px;background:var(--ink);color:var(--lime);display:grid;place-items:center;font-style:normal;font-size:14px}
+.links{display:flex;align-items:center;gap:26px;font-size:15px;font-weight:500}
+@media(max-width:1020px){.links{gap:16px}}
+.links a{text-decoration:none;color:var(--mute);transition:color .3s}
+.links a:hover{color:var(--blue)}
+.cta{padding:11px 20px;border-radius:99px;background:var(--blue);color:#fff!important;font-weight:700}
+@media(max-width:860px){.links a:not(.cta){display:none}}
+.cur,.ring{position:fixed;left:0;top:0;pointer-events:none;z-index:100;border-radius:50%;transform:translate(-50%,-50%)}
+.cur{width:8px;height:8px;background:var(--blue)}
+.ring{width:38px;height:38px;border:1.5px solid var(--blue);transition:width .25s,height .25s,background .25s,border-color .25s}
+.ring.big{width:70px;height:70px;background:rgba(198,244,50,.35);border-color:var(--lime)}
+@media (hover:none),(max-width:860px){.cur,.ring{display:none}}
+.curtain{position:fixed;inset:0;z-index:95;pointer-events:none}
+.curtain i{position:absolute;inset:0;transform:translateY(100%)}
+.curtain i:nth-child(1){background:var(--lime)}
+.curtain i:nth-child(2){background:var(--blue)}
+.curtain.go i:nth-child(1){animation:cur 1s cubic-bezier(.7,0,.3,1) forwards}
+.curtain.go i:nth-child(2){animation:cur 1s .08s cubic-bezier(.7,0,.3,1) forwards}
+@keyframes cur{45%,55%{transform:translateY(0)}100%{transform:translateY(-100%)}}
+</style>
+<div id="bar"></div>
+<div class="cur" id="cur"></div><div class="ring" id="ring"></div>
+<div class="curtain" id="curtain"><i></i><i></i></div>
+<nav id="nav"><div class="wrap">
+  <a class="logo jump" href="#home"><i>SB</i>Md Shihab Babu</a>
+  <div class="links">
+    <a class="jump" href="#about">About</a><a class="jump" href="#global">International</a><a class="jump" href="#map">Map</a><a class="jump" href="#work">Work</a><a class="jump" href="#research">Research</a><a class="jump" href="#gallery">Gallery</a><a class="cta jump magnet" href="#contact">Contact</a>
+  </div>
+</div></nav>
+
+<style>
+#home{min-height:100vh;min-height:100svh;padding:0;display:flex;align-items:center;overflow:hidden}
+#home::before{content:"";position:absolute;right:-10%;top:-20%;width:70vw;height:70vw;border-radius:50%;background:radial-gradient(circle,rgba(47,91,255,.14),transparent 60%)}
+#home::after{content:"";position:absolute;left:-15%;bottom:-30%;width:55vw;height:55vw;border-radius:50%;background:radial-gradient(circle,rgba(25,211,162,.14),transparent 60%)}
+#shapes{position:absolute;inset:0;width:100%;height:100%;z-index:1;cursor:grab;touch-action:pan-y}
+.hero{position:relative;width:100%;z-index:2;pointer-events:none;padding-top:100px;padding-bottom:70px}
+.hero .btns a{pointer-events:auto}
+.hero h1{font-size:clamp(40px,min(7.8vw,22vh),119px);font-weight:900;text-transform:uppercase;line-height:.86;letter-spacing:-.04em}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.04em}
+.hero h1 .ch{display:inline-block;transform:translateY(110%) rotate(8deg);animation:up .9s cubic-bezier(.2,.8,.2,1) forwards}
+.hero h1 .hl{background:var(--lime);padding:0 .06em;display:inline-block}
+@keyframes up{to{transform:none}}
+.tag{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:14px;background:#fff;border:1px solid var(--line);border-radius:99px;padding:8px 16px 8px 10px;margin-bottom:26px;opacity:0;animation:fade .8s .2s forwards}
+.tag b{width:10px;height:10px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 4px rgba(25,211,162,.2)}
+.role{font-size:clamp(18px,2.2vw,24px);color:var(--mute);max-width:34ch;margin:30px 0 34px;opacity:0;animation:fade 1s .9s forwards}
+.role strong{color:var(--ink)}
+@keyframes fade{to{opacity:1}}
+.btns{display:flex;flex-wrap:wrap;gap:14px;opacity:0;animation:fade 1s 1.1s forwards}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:99px;font:700 16px Manrope,sans-serif;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);background:transparent;cursor:pointer;transition:background .3s,color .3s,transform .2s}
+.btn.main{background:var(--ink);color:#fff}
+.btn.main:hover{background:var(--blue);border-color:var(--blue)}
+.btn:not(.main):hover{background:var(--lime)}
+.btn:focus-visible,.chips button:focus-visible,.flip:focus-visible,.gi:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.scroll-hint{position:absolute;left:20px;bottom:24px;z-index:2;font-size:13px;color:var(--mute);display:flex;align-items:center;gap:10px}
+.scroll-hint i{width:1px;height:40px;background:var(--ink);transform-origin:top;animation:line 1.8s infinite}
+@keyframes line{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+.ic{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.lab{position:absolute;z-index:3;right:max(20px,calc((100vw - 1240px)/2 + 20px));top:96px;bottom:46px;width:min(40vw,540px);display:flex;flex-direction:column;gap:12px;pointer-events:none}
+#labspace{flex:1;min-height:0}
+.lcard{pointer-events:auto;padding:14px 18px;border-radius:18px;min-height:112px}
+.lcard .k{display:inline-block;font-size:13px;font-weight:700;border-radius:99px;padding:2px 11px;background:var(--lime)}
+.lcard .k.quant{background:var(--blue);color:#fff}
+.lcard h3{display:inline;font-size:18px;margin-left:8px}
+.lcard p{margin:8px 0 0;color:var(--mute);font-size:15px;line-height:1.45}
+/* the tools are tapped directly; these buttons stay for keyboard and screen readers only */
+.dock{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.lhint{align-self:center;display:flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:var(--blue)}
+.gtog:focus-visible,.sk:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+#hlabel{position:absolute;left:0;top:0;z-index:4;pointer-events:none;background:var(--ink);color:#fff;font-weight:700;font-size:13px;padding:5px 12px;border-radius:99px;opacity:0;transition:opacity .2s;white-space:nowrap}
+@media(max-height:740px) and (min-width:861px){.hero{padding-top:84px;padding-bottom:44px}.hero h1{font-size:min(7.8vw,19vh)}.tag{margin-bottom:14px}.role{margin:18px 0 20px;font-size:19px}.lab{top:80px;bottom:36px}.lcard{padding:10px 16px;min-height:92px}.lcard p{margin-top:5px;font-size:14px}.scroll-hint{display:none}}
+@media(max-width:860px){#home{flex-direction:column;align-items:stretch;padding-bottom:40px}.hero{padding-bottom:28px;width:100%}.hero h1{font-size:min(14.2vw,108px)}.logo{font-size:17px;gap:8px}.lab{position:relative;inset:auto;right:auto;top:auto;bottom:auto;width:auto;margin:0 20px}#labspace{flex:none;height:360px}.scroll-hint{display:none}}
+</style>
+<section id="home">
+  <canvas id="shapes" aria-label="Six 3D research tools: recorder, speech bubbles, notebook, coded transcript, survey tablet and bar chart. Tap one to switch it on."></canvas>
+  <div class="wrap hero">
+    <span class="tag"><b></b>Open to research roles · Bangladesh</span>
+    <h1 id="name"><span class="ln"><span data-t="Md "></span><span class="hl" data-t="Shihab"></span></span><span class="ln" data-t="Babu."></span></h1>
+    <p class="role"><strong>Junior Researcher</strong> in qualitative research, working with local and <strong>international teams</strong>. MSS in Sociology, University of Chittagong.</p>
+    <div class="btns">
+      <a class="btn main magnet jump" href="#work">See my work</a>
+      <a class="btn magnet" href="Shihab_Babu_Short_CV.pdf" target="_blank" rel="noopener">Short CV</a>
     </div>
+  </div>
+  <div class="lab"><div id="labspace"></div>
+    <div class="lhint"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11V4.500a1.800 1.800 0 0 1 3.600 0V11l5.200 1a2 2 0 0 1 1.600 2.300L18.500 21H10l-4.500-6.500a1.600 1.600 0 0 1 2.400-2z"/></svg>Tap a tool to switch it on, drag to spin it</div>
+    <div class="lcard glass" id="lcard" aria-live="polite"></div>
+    <div class="dock" id="dock" role="group" aria-label="Research tools"></div>
+  </div>
+  <div id="hlabel" aria-hidden="true"></div>
+  <div class="scroll-hint"><i></i>Scroll</div>
+</section>
 
-    <!-- Navigation -->
-    <nav id="navbar" class="fixed top-0 w-full z-50 transition-all duration-700 bg-transparent py-10 border-transparent">
-        <div class="max-w-[1400px] mx-auto px-10 flex justify-between items-center">
-            <a href="#home" class="flex items-center gap-4 cursor-pointer group">
-                <div class="w-10 h-10 bg-teal-600 rounded-lg flex items-center justify-center font-black shadow-lg shadow-teal-600/20 text-white group-hover:rotate-6 transition-transform">SB</div>
-                <div class="flex flex-col">
-                    <span class="text-xl font-black tracking-tighter uppercase leading-none text-slate-900">Shihab Babu</span>
-                    <span class="text-[9px] font-bold uppercase tracking-[0.4em] text-teal-600">Researcher</span>
-                </div>
-            </a>
-            <div class="hidden lg:flex items-center gap-12 text-[10px] font-black uppercase tracking-[0.3em] text-slate-400">
-                <a href="#framework" class="hover:text-teal-600 transition-colors">Expertise</a>
-                <a href="#log" class="hover:text-teal-600 transition-colors">Field Log</a>
-                <a href="#accreditation" class="hover:text-teal-600 transition-colors">Training</a>
-                <a href="#academy" class="hover:text-teal-600 transition-colors">Academy</a>
-                <a href="#contact" class="px-8 py-2.5 bg-teal-600 text-white rounded-full hover:bg-teal-700 transition-all shadow-md shadow-teal-600/20">Contact</a>
-            </div>
-        </div>
-    </nav>
+<style>
+.marquee{background:var(--ink);color:#fff;overflow:hidden;padding:22px 0;transform:rotate(-1.5deg);margin:-10px -20px 0;position:relative;z-index:3}
+.marquee div{display:flex;gap:56px;width:max-content;animation:mq 30s linear infinite;font:800 clamp(22px,3vw,34px) Archivo,sans-serif;text-transform:uppercase}
+.marquee span{display:flex;align-items:center;gap:56px;white-space:nowrap}
+.marquee span::after{content:"";width:14px;height:14px;background:var(--lime);transform:rotate(45deg)}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="marquee" aria-label="Organisations worked with"><div id="mq"></div></div>
 
-    <main class="relative z-10">
-        
-        <!-- Hero Section -->
-        <section id="home" class="relative min-h-screen flex flex-col justify-center px-10 pt-40">
-            <div class="max-w-[1400px] mx-auto w-full">
-                <div class="reveal relative mb-24">
-                    <p class="text-teal-600 font-black uppercase tracking-[0.5em] text-sm mb-8 flex items-center gap-4">
-                        <span class="h-[2px] w-12 bg-teal-500"></span> University of Chittagong
-                    </p>
-                    <h1 class="text-[12vw] lg:text-[14rem] font-black leading-[0.75] tracking-tighter text-slate-900 select-none">
-                        SHIHAB<br />BABU<span class="text-teal-500 italic">.</span>
-                    </h1>
-                    
-                    <div class="mt-20 max-w-5xl space-y-12 relative z-10">
-                        <div class="space-y-10 relative">
-                            <i data-lucide="quote" class="text-teal-600 opacity-10 absolute -top-12 -left-12 hidden md:block w-20 h-20"></i>
-                            <h2 class="text-4xl md:text-6xl lg:text-7xl font-serif italic text-slate-800 leading-[1.2] tracking-tight">
-                                "Sociology is the art of <span class="text-teal-600 not-italic font-black pr-2">listening</span> 
-                                to narratives; Research is the science of making them <span class="text-slate-900 not-italic font-black pr-2 underline decoration-teal-500/30">indisputable</span>."
-                            </h2>
-                        </div>
-                        
-                        <div class="flex flex-wrap items-center gap-12 pt-8">
-                            <a href="#log" class="group flex items-center gap-6 px-12 py-6 bg-slate-900 text-white font-black text-xs uppercase tracking-[0.2em] rounded-2xl transition-all shadow-xl hover:bg-teal-600 hover:scale-105 active:scale-95">
-                                Explore Projects <i data-lucide="chevron-right" class="w-5 h-5"></i>
-                            </a>
-                            <p class="text-xl md:text-2xl text-slate-500 font-light italic max-w-xl border-l-2 border-teal-500/20 pl-10">
-                                Managing complex data missions for global stakeholders including <span class="text-slate-900 font-bold not-italic">UNICEF & World Vision.</span>
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+<style>
+.stats{padding:110px 0 40px}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.stat{padding:28px 24px}
+.stat b{display:block;font:900 clamp(46px,6vw,78px)/1 Archivo,sans-serif;letter-spacing:-.03em}
+.stat b em{font-style:normal;color:var(--blue)}
+.stat span{color:var(--mute);font-size:15px}
+@media(max-width:800px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="stats"><div class="wrap">
+  <div class="stat glass reveal"><b><i class="count" data-to="170">0</i><em>+</em></b><span>surveys completed in a single project</span></div>
+  <div class="stat glass reveal"><b><i class="count" data-to="25">0</i></b><span>enumerators supervised in Rohingya camps</span></div>
+  <div class="stat glass reveal"><b><i class="count" data-to="12">0</i><em>+</em></b><span>field missions and research projects</span></div>
+  <div class="stat glass reveal"><b><i class="count" data-to="6">0</i></b><span>international organisations, from UNICEF to ESCP Berlin</span></div>
+</div></section>
 
-        <!-- Partners Bar -->
-        <section class="py-20 border-y border-teal-600/5 bg-white shadow-sm">
-           <div class="max-w-[1400px] mx-auto px-10">
-              <div class="grid grid-cols-2 lg:grid-cols-6 gap-10 items-center justify-center opacity-40 grayscale hover:grayscale-0 hover:opacity-100 transition-all duration-700">
-                <span class="text-xl font-black tracking-tighter text-slate-900 text-center">UNICEF</span>
-                <span class="text-xl font-black tracking-tighter text-slate-900 text-center">WATER AID</span>
-                <span class="text-xl font-black tracking-tighter text-slate-900 text-center">WORLD VISION</span>
-                <span class="text-xl font-black tracking-tighter text-slate-900 text-center">SAVE THE CHILDREN</span>
-                <span class="text-xl font-black tracking-tighter text-slate-900 text-center">YPSA</span>
-                <span class="text-xl font-black tracking-tighter text-slate-900 text-center">GAOTEK</span>
-              </div>
-           </div>
-        </section>
+<style>
+.about{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:70px;align-items:center}
+.ph{perspective:1100px}
+.ph .card3d{position:relative;border-radius:28px;overflow:hidden;transform-style:preserve-3d;transition:transform .2s ease-out;box-shadow:0 50px 80px -40px rgba(13,20,38,.45)}
+.ph img{display:block;width:100%;aspect-ratio:42/50;object-fit:cover}
+.ph .badge{position:absolute;left:18px;bottom:18px;transform:translateZ(70px);background:var(--lime);color:var(--ink);font-weight:800;padding:10px 16px;border-radius:99px;font-size:14px}
+.ph .shine{position:absolute;inset:0;background:radial-gradient(circle at var(--x,50%) var(--y,50%),rgba(255,255,255,.35),transparent 55%);pointer-events:none}
+.ph .cube{position:absolute;right:-26px;top:-26px;width:70px;height:70px;transform-style:preserve-3d;animation:cube 10s linear infinite;transform:translateZ(90px)}
+.ph .cube i{position:absolute;inset:0;border-radius:6px}
+@keyframes cube{to{transform:translateZ(90px) rotateX(360deg) rotateY(360deg)}}
+.about p{color:var(--mute);font-size:17px;max-width:62ch}
+.about p strong{color:var(--ink)}
+.chiprow{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chiprow span{background:#fff;border:1px solid var(--line);border-radius:99px;padding:7px 15px;font-size:14px;font-weight:500}
+.featured{display:flex;gap:16px;align-items:center;margin-top:30px;padding:18px 20px;text-decoration:none}
+.featured b{display:block;font-size:15px}
+.featured span{color:var(--mute);font-size:14px}
+.featured i{flex:none;width:44px;height:44px;border-radius:12px;background:var(--blue);color:#fff;display:grid;place-items:center;font-style:normal;font-weight:800}
+@media(max-width:860px){.about{grid-template-columns:1fr;gap:50px}.ph{max-width:390px}}
+</style>
+<section id="about"><div class="wrap about">
+  <div class="ph reveal"><div class="card3d" id="tilt"><img src="photo.jpg" alt="Portrait of Md Shihab Babu"><div class="shine"></div><div class="badge">MSS · Sociology · CU</div></div></div>
+  <div class="reveal">
+    <span class="kicker">About me</span>
+    <h2>I listen.<br>Then I <mark>prove</mark> it.</h2>
+    <p style="margin-top:28px">I am a sociology researcher at the <strong>University of Chittagong</strong>, finishing my MSS with a qualitative thesis on climate-induced livelihood vulnerability among small-scale fishers in Chattogram.</p>
+    <p>Since 2023 I have worked on field research for <strong>UNICEF, Save the Children, World Vision, WaterAid and Terre des hommes</strong>, including in Rohingya camps and host communities. I run KIIs, FGDs, IDIs and case studies, manage household surveys on KoboToolbox and SurveyCTO, and lead enumerator teams.</p>
+    <p>Today I am a Research Assistant to two faculty members, and in December 2026 I supported an <strong>ESCP Business School (Berlin)</strong> study on Bangladesh's microfinance ecosystem.</p>
+    <div class="chiprow"><span>Bangla · native</span><span>English · IELTS 6.5</span><span>Chittagonian · good understanding</span></div>
+    <a class="featured glass jump" href="#featured"><i>★</i><div><b>Featured on the Centre for Qualitative Research website</b><span>See how my fieldwork photo is used on their homepage ↓</span></div></a>
+  </div>
+</div></section>
 
-        <!-- Metrics -->
-        <section class="py-32 bg-white">
-            <div class="max-w-[1400px] mx-auto px-10 grid grid-cols-2 md:grid-cols-4 gap-12" id="metrics-container">
-                <!-- Injected via JS -->
-            </div>
-        </section>
+<style>
+#global{background:var(--blue);color:#fff;overflow:hidden;padding:90px 0}
+#global .kicker{color:#fff}#global .kicker::before{background:var(--lime)}
+.ghead{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px;align-items:end}
+.ghead p{margin:0;font-size:18px}
+.gmap{position:relative;perspective:1400px;margin:18px 0 16px}
+#world{display:block;width:100%;aspect-ratio:2.9;transition:transform .3s ease-out}
+.gnow{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 22px;align-items:start;background:#fff;color:var(--ink);border-radius:22px;padding:22px 26px;min-height:148px}
+.gnow .o{font:900 clamp(24px,3vw,36px)/1.05 Archivo,sans-serif;max-width:12ch}
+.gnow b{display:block;font-size:18px}
+.gnow p{margin:4px 0 10px;color:var(--mute);font-size:16px}
+.gnow em{font-style:normal;font-weight:700;font-size:13px;background:var(--lime);border-radius:99px;padding:3px 11px;margin-right:6px;display:inline-block}
+.gorgs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-top:12px}
+.gorgs button{min-height:56px;padding:8px 10px;border-radius:14px;border:1.5px solid rgba(255,255,255,.55);background:transparent;color:#fff;font:800 15px/1.2 Archivo,sans-serif;cursor:pointer;transition:background .25s,color .25s}
+.gorgs button:hover{border-color:#fff;background:rgba(255,255,255,.14)}
+.gorgs button[aria-pressed=true]{background:var(--lime);border-color:var(--lime);color:var(--ink)}
+.gorgs button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.job .intl{align-self:flex-start;font-size:13px;font-weight:800;padding:4px 10px;border-radius:6px;margin:0 0 14px;background:var(--blue);color:#fff}
+.job .rr{display:flex;flex-wrap:wrap;gap:0 6px}
+@media(max-width:860px){.ghead{grid-template-columns:minmax(0,1fr);gap:20px}.gorgs{grid-template-columns:repeat(2,minmax(0,1fr))}.gnow{grid-template-columns:minmax(0,1fr)}.gnow .o{max-width:none}#world{aspect-ratio:1.75}}
+</style>
+<section id="global"><div class="wrap">
+  <div class="ghead reveal"><div><span class="kicker">International work</span><h2>Local field, <mark>global</mark> teams.</h2></div>
+  <p>I collect and analyse field data in Bangladesh for an international university study and for international organisations.</p></div>
+  <div class="gmap"><canvas id="world" role="img" aria-label="Dotted world map. Lines join Bangladesh with Germany, Spain and the United States, the countries of the ESCP study team."></canvas></div>
+  <div class="gnow" id="gnow" aria-live="polite"></div>
+  <div class="gorgs" id="gorgs" role="group" aria-label="International organisations"></div>
+</div></section>
 
-        <!-- Framework -->
-        <section id="framework" class="py-40 px-10 relative">
-            <div class="max-w-[1400px] mx-auto">
-                <div class="reveal flex flex-col md:flex-row md:items-end justify-between mb-32 gap-8">
-                    <div>
-                        <h2 class="text-[11px] font-black text-teal-600 uppercase tracking-[0.5em] mb-4">Core Framework</h2>
-                        <h3 class="text-6xl md:text-8xl font-black text-slate-900 tracking-tighter">Research Tools.</h3>
-                    </div>
-                    <p class="text-slate-400 max-w-sm text-lg font-medium italic border-l-4 border-teal-500/20 pl-8">High-precision methodologies for human-centric research missions.</p>
-                </div>
+<style>
+#map{padding:110px 0;overflow:hidden}
+.mapgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:36px;align-items:center}
+.places{display:grid;gap:12px;margin-top:28px}
+.place{display:block;width:100%;text-align:left;font:inherit;color:inherit;padding:16px 18px;cursor:pointer;transition:transform .3s,box-shadow .3s}
+.place:hover,.place.on{transform:translateX(8px)}
+.place.on{box-shadow:inset 0 0 0 2px var(--c)}
+.place .hd{display:flex;align-items:center;gap:12px}
+.place .hd i{flex:none;width:14px;height:14px;border-radius:4px;background:var(--c)}
+.place .hd b{font-size:17px;flex:1}
+.place .hd em{font-style:normal;color:var(--mute);font-size:14px}
+.place .more{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s}
+.place.on .more{grid-template-rows:1fr}
+.place .more>span{overflow:hidden;color:var(--mute);font-size:14px;line-height:1.7}
+.place .more>span span{display:block}
+.place .more>span span:first-child{margin-top:8px}
+.place:focus-visible,.zoom button:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.gwrap{position:relative}
+#bd{width:100%;height:680px;display:block;border-radius:24px;cursor:grab;touch-action:pan-y}
+#bd:active{cursor:grabbing}
+.glab{position:absolute;left:0;top:0;font-size:13px;font-weight:800;background:#fff;color:var(--ink);padding:4px 11px;border-radius:99px;pointer-events:none;white-space:nowrap;box-shadow:0 6px 16px -6px rgba(13,20,38,.4);transition:opacity .3s}
+.glab.pin{background:var(--ink);color:#fff;font-weight:700;padding:1px 9px}
+#mtip{background:var(--ink);color:#fff;opacity:0}
+.zoom{position:absolute;right:0;top:50%;transform:translateY(-50%);display:grid;gap:8px}
+.zoom button{width:48px;height:48px;border-radius:14px;border:1px solid var(--line);background:#fff;color:var(--ink);font:800 22px/1 Archivo,sans-serif;cursor:pointer;transition:background .2s}
+.zoom button:hover{background:var(--lime)}
+.zoom button.t{font-size:13px}
+.mnote{font-size:13px;color:var(--mute);text-align:center;margin:4px 0 0}
+@media(max-width:860px){.mapgrid{grid-template-columns:minmax(0,1fr)}#bd{height:480px}.zoom{position:static;transform:none;display:flex;justify-content:center;margin:6px 0 12px}}
+</style>
+<section id="map"><div class="wrap mapgrid">
+  <div class="reveal">
+    <span class="kicker">Field map</span>
+    <h2>From the <mark>char</mark> to the camps.</h2>
+    <p style="color:var(--mute);margin-top:22px;max-width:46ch">The raised districts are where I have done fieldwork. Tap one to fly in and see the places.</p>
+    <div class="places" id="places"></div>
+  </div>
+  <div class="gwrap reveal"><canvas id="bd" role="img" aria-label="3D map of the 64 districts of Bangladesh. Chattogram, Cox's Bazar, Kurigram and Sylhet are raised to show fieldwork."></canvas><div id="glabs" aria-hidden="true"></div><div class="glab" id="mtip" aria-hidden="true"></div>
+    <div class="zoom"><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out">−</button><button type="button" id="zre" class="t" aria-label="Show the whole country">All</button></div>
+    <p class="mnote">Drag to turn, drag to move when zoomed in. Pinch, double-click or use the buttons to zoom.<br>Boundaries: BBS / OCHA via geoBoundaries, CC BY 3.0 IGO</p>
+  </div>
+</div></section>
 
-                <div class="grid lg:grid-cols-3 gap-10" id="framework-container">
-                    <!-- Injected via JS -->
-                </div>
-            </div>
-        </section>
+<style>
+#skills{background:#fff;border-block:1px solid var(--line);overflow:hidden}
+.skhead{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px;align-items:end}
+.skillnote{color:var(--mute);font-size:17px;margin:0}
+.skillnote strong{color:var(--ink)}
+.g-qual{--g:var(--lime);--gi:var(--ink);--pb:#ECFBBE}.g-quant{--g:var(--blue);--gi:#fff;--pb:#E3EAFF}.g-tools{--g:var(--mint);--gi:var(--ink);--pb:#DCF8EF}.g-field{--g:var(--coral);--gi:var(--ink);--pb:#FFE8DF}
+.groups{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:38px 0 14px}
+.gtog{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:center;padding:14px;border-radius:18px;border:1.5px solid var(--line);background:#fff;color:var(--ink);font:inherit;text-align:left;cursor:pointer;transition:border-color .25s,background .25s,color .25s}
+.gtog i{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--g);color:var(--gi)}
+.gtog b{display:block;font:800 17px/1.25 Archivo,sans-serif}
+.gtog em{display:block;font-style:normal;color:var(--mute);font-size:14px;line-height:1.35}
+.gtog:hover{border-color:var(--ink)}
+.gtog.core{background:var(--lime);border-color:var(--lime)}.gtog.core em{color:var(--ink)}.gtog.core i{background:var(--ink);color:var(--lime)}
+.gtog[aria-expanded=true]{background:var(--ink);border-color:var(--ink);color:#fff}.gtog[aria-expanded=true] em{color:#C5CCDE}.gtog[aria-expanded=true] i{background:var(--g);color:var(--gi)}
+#mgrid{position:relative;height:clamp(480px,calc(100vh - 110px),660px)}
+.mp{--x:0;--y:0;position:absolute;left:calc(var(--x)*(50% + 7px));top:calc(var(--y)*(50% + 7px));width:calc(50% - 7px);height:calc(50% - 7px);border-radius:26px;background:var(--pb);overflow:hidden;cursor:pointer;z-index:1;transition:left .6s cubic-bezier(.2,.8,.2,1),top .6s cubic-bezier(.2,.8,.2,1),width .6s cubic-bezier(.2,.8,.2,1),height .6s cubic-bezier(.2,.8,.2,1),opacity .35s,transform .5s,box-shadow .3s,z-index 0s .6s}
+.mp:hover{box-shadow:inset 0 0 0 2px var(--g)}
+.mp.open{left:0;top:0;width:100%;height:100%;cursor:default;z-index:3;box-shadow:none;transition-delay:0s}
+#mgrid.has .mp:not(.open){opacity:0;transform:scale(.92);pointer-events:none}
+.mp .hd{position:absolute;left:20px;top:16px;z-index:300;font:800 17px/1.2 Archivo,sans-serif;pointer-events:none;transition:font-size .4s}
+.mp .hd small{display:block;font:500 14px Manrope,sans-serif;color:var(--mute)}
+.mp.open .hd{font-size:28px;left:26px;top:22px}
+.mp .xb{position:absolute;right:16px;top:14px;z-index:301;min-height:44px;min-width:44px;display:flex;align-items:center;justify-content:center;gap:8px;border-radius:99px;border:0;background:rgba(255,255,255,.8);color:var(--ink);font:700 14px Manrope,sans-serif;padding:0 13px;cursor:pointer}
+.mp .xb:hover{background:#fff}
+.mp .xb span{display:none}.mp.open .xb span{display:inline}
+.mp .xb .b{display:none}.mp.open .xb .a{display:none}.mp.open .xb .b{display:block}
+.ms{position:absolute;inset:56px 0 14px;user-select:none;-webkit-user-select:none}
+.mp.open .ms{inset:80px 0 118px;cursor:grab;touch-action:pan-y}
+.sk{position:absolute;left:50%;top:50%;display:flex;align-items:center;gap:8px;white-space:nowrap;font:800 15px Archivo,sans-serif;color:var(--ink);padding:5px 14px 5px 5px;border-radius:99px;border:0;background:#fff;pointer-events:none;will-change:transform,opacity;box-shadow:0 12px 24px -16px rgba(13,20,38,.6)}
+.sk i{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--g);color:var(--gi);flex:none}
+.sk i.lg,.md i.lg{background:#fff;border-radius:8px}.sk i.lg img{display:block;width:28px;height:28px;object-fit:contain}.md i.lg img{display:block;width:42px;height:42px;object-fit:contain}
+.mp.open .sk{cursor:pointer;font-size:17px}
+.mp.open .sk.sel{background:var(--ink);color:#fff}
+.mp.mini .sk{padding:4px}.mp.mini .sk span{display:none}
+.md{position:absolute;left:22px;right:22px;bottom:20px;z-index:300;display:flex;gap:14px;align-items:center;min-height:84px;padding:12px 18px;border-radius:18px;background:#fff;opacity:0;transform:translateY(20px);pointer-events:none;visibility:hidden;transition:opacity .3s,transform .4s}
+.mp.open .md{opacity:1;transform:none;visibility:visible;transition-delay:.25s}
+.md i{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:var(--g);color:var(--gi);flex:none}
+.md b{display:block;font:800 18px Archivo,sans-serif}
+.md span{display:block;color:var(--mute);font-size:15px;line-height:1.4}
+.gtog:focus-visible,.sk:focus-visible,.xb:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+@media(max-width:1020px){.groups{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.skhead{grid-template-columns:minmax(0,1fr);gap:20px}.groups{gap:10px}.gtog{grid-template-columns:36px minmax(0,1fr);gap:9px;padding:10px}.gtog i{width:36px;height:36px;border-radius:10px}.gtog b{font-size:15px}.gtog em{display:none}#mgrid{height:520px}.mp .hd{left:14px;top:14px;font-size:15px;right:56px}.mp .hd small{font-size:13px}.mp .xb{right:6px;top:6px}.mp.open .hd{font-size:22px;left:18px;top:18px;right:110px}.mp:not(.open) .ms{inset:62px 0 8px}.mp.open .ms{inset:76px 0 140px}.md{left:12px;right:12px;bottom:12px}.mp.open .sk{font-size:14px;padding:4px 11px 4px 4px;gap:6px}.sk i{width:28px;height:28px}.sk .ic{width:17px;height:17px}}
+</style>
+<section id="skills"><div class="wrap">
+  <div class="skhead reveal"><div><span class="kicker">Toolkit</span><h2>Methods <mark>in</mark> motion.</h2></div>
+  <p class="skillnote">I have worked on both qualitative and quantitative projects. <strong>Qualitative research is my strong zone.</strong> Open a group, then tap a method to see where I used it.</p></div>
+  <div class="groups" id="groups"></div>
+  <div id="mgrid"></div>
+</div></section>
 
-        <!-- Field Log Timeline -->
-        <section id="log" class="py-40 px-10 bg-slate-50 border-y border-teal-600/5">
-            <div class="max-w-[1400px] mx-auto">
-                <div class="reveal mb-32">
-                    <h2 class="text-[11px] font-black text-teal-600 uppercase tracking-[0.5em] mb-4">Project Archive</h2>
-                    <h3 class="text-6xl md:text-8xl font-black text-slate-900 tracking-tighter italic leading-none">The Field Log.</h3>
-                    <p class="text-slate-400 mt-6 max-w-xl italic">Active participation in 12+ large-scale field missions. Click to expand insights.</p>
-                </div>
+<style>
+#work{padding:0}
+.hz{position:relative}
+.hz .stick{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:flex;flex-direction:column;justify-content:center;gap:34px}
+.workhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips button{font:700 14px Manrope,sans-serif;min-height:44px;padding:0 18px;border-radius:99px;border:1.5px solid var(--line);background:#fff;color:var(--mute);cursor:pointer;transition:all .3s}
+.chips button.on{background:var(--ink);border-color:var(--ink);color:var(--lime)}
+.track{display:flex;gap:20px;padding:10px 20px 10px max(20px,calc((100vw - 1200px)/2));will-change:transform}
+.job{flex:none;width:min(380px,82vw);min-height:300px;padding:28px;display:flex;flex-direction:column;transform-style:preserve-3d;transition:transform .25s ease-out,opacity .4s}
+.job.hide{display:none}
+.job .top{display:flex;justify-content:space-between;gap:12px;font-size:13px;color:var(--mute)}
+.job .who{color:var(--blue);font-weight:800}
+.job h3{font-size:25px;font-weight:800;margin:18px 0 8px}
+.job .r{display:inline-block;align-self:flex-start;background:var(--lime);font-weight:800;font-size:13px;padding:4px 10px;border-radius:6px;margin-bottom:14px}
+.job p{color:var(--mute);font-size:15px;margin:0}
+.job .n{margin-top:auto;padding-top:18px;font:900 44px/1 Archivo,sans-serif;color:var(--line)}
+.prog{height:3px;background:var(--line);border-radius:3px;overflow:hidden;margin:0 20px}
+.prog i{display:block;height:100%;width:0;background:var(--blue)}
+@media(max-width:860px){.hz .stick{position:static;height:auto;padding:100px 0}.track{flex-direction:column;padding:0 20px;transform:none!important}.job{width:100%}.prog{display:none}}
+</style>
+<section id="work" class="hz">
+  <div class="stick">
+    <div class="wrap workhead">
+      <div><span class="kicker">Field work</span><h2>Where I've <mark>worked</mark>.</h2></div>
+      <div class="chips" role="group" aria-label="Filter projects">
+        <button class="on" data-f="all" aria-pressed="true">All</button><button data-f="intl" aria-pressed="false">International</button><button data-f="lead" aria-pressed="false">Leadership</button><button data-f="qual" aria-pressed="false">Qualitative</button><button data-f="survey" aria-pressed="false">Surveys</button><button data-f="ra" aria-pressed="false">Research assistant</button>
+      </div>
+    </div>
+    <div class="track" id="track"></div>
+    <div class="wrap" style="width:100%"><div class="prog"><i id="prog"></i></div></div>
+  </div>
+</section>
 
-                <div class="space-y-6" id="experiences-container">
-                    <!-- Injected via JS -->
-                </div>
-            </div>
-        </section>
+<style>
+#featured{overflow:hidden;background:var(--ink);color:#fff}
+#featured .kicker{color:var(--lime)}#featured .kicker::before{background:var(--lime)}
+.fgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:60px;align-items:center}
+#featured h2 mark{background:var(--lime)}
+#featured p{color:#B8C1D9;font-size:17px;max-width:48ch}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 30px}
+.facts span{border:1px solid rgba(255,255,255,.18);border-radius:99px;padding:7px 14px;font-size:14px}
+#featured .btn{border-color:#fff;color:#fff}#featured .btn.main{background:var(--lime);border-color:var(--lime);color:var(--ink)}
+.browser{perspective:1400px}
+.bframe{border-radius:18px;overflow:hidden;background:#fff;transform:rotateY(-14deg) rotateX(6deg);transform-style:preserve-3d;transition:transform .3s ease-out;box-shadow:0 60px 90px -40px rgba(0,0,0,.8);animation:bob 6s ease-in-out infinite}
+@keyframes bob{50%{translate:0 -12px}}
+.bbar{display:flex;align-items:center;gap:8px;padding:12px 14px;background:#EEF1F8;color:var(--mute);font-size:13px}
+.bbar i{width:11px;height:11px;border-radius:50%;background:#FF5F57}.bbar i:nth-child(2){background:#FEBC2E}.bbar i:nth-child(3){background:#28C840}
+.bbar span{flex:1;background:#fff;border-radius:99px;padding:4px 14px;margin-left:8px}
+.bframe img{display:block;width:100%}
+@keyframes pg{to{transform:scale(2.2);opacity:0}}
+.flabel{position:absolute;transform:translateZ(80px);background:var(--lime);color:var(--ink);font-weight:800;font-size:13px;padding:6px 12px;border-radius:99px;left:63%;top:27%}
+.flabel::after{content:"";position:absolute;right:16px;bottom:-7px;border:8px solid transparent;border-bottom:0;border-top-color:var(--lime)}
+@media(max-width:860px){.fgrid{grid-template-columns:1fr}.bframe{transform:none}}
+</style>
+<section id="featured"><div class="wrap fgrid">
+  <div class="reveal">
+    <span class="kicker">Featured</span>
+    <h2>As seen on <mark>CQR</mark>.</h2>
+    <p style="margin-top:24px">The Centre for Qualitative Research uses a photo of me interviewing a respondent in the field on its homepage, beside its line about conducting groundbreaking studies and data-driven research.</p>
+    <div class="facts"><span>Centre for Qualitative Research</span><span>Homepage feature</span><span>cqr.org.bd</span></div>
+    <a class="btn main magnet" href="https://cqr.org.bd" target="_blank" rel="noopener">See it on cqr.org.bd</a>
+  </div>
+  <div class="browser reveal"><div class="bframe" id="bframe" style="position:relative"><div class="bbar"><i></i><i></i><i></i><span>cqr.org.bd</span></div><img src="featured.jpg" alt="Screenshot of the Centre for Qualitative Research homepage showing Shihab interviewing a respondent"><div class="flabel">That's me</div></div></div>
+</div></section>
 
-        <!-- Accreditations -->
-        <section id="accreditation" class="py-40 px-10 bg-white">
-            <div class="max-w-[1400px] mx-auto">
-                <div class="reveal flex flex-col md:flex-row md:items-end justify-between mb-32 gap-8 text-center md:text-left">
-                    <div>
-                        <h2 class="text-[11px] font-black text-teal-600 uppercase tracking-[0.5em] mb-4">Accreditations</h2>
-                        <h3 class="text-6xl md:text-8xl font-black text-slate-900 tracking-tighter leading-none">Training.</h3>
-                    </div>
-                </div>
+<style>
+#research{background:#fff;border-block:1px solid var(--line)}
+.flips{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,440px),1fr));gap:20px;margin-top:50px}
+.flip{perspective:1300px;min-height:270px;cursor:pointer}
+.flip .in{position:relative;height:100%;min-height:270px;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+.flip.on .in{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;border-radius:24px;padding:30px;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;flex-direction:column}
+.front{background:var(--bg);border:1px solid var(--line)}
+.back{background:var(--blue);color:#fff;transform:rotateY(180deg)}
+.face .t{font-size:13px;font-weight:800;color:var(--blue)}
+.back .t{color:var(--lime)}
+.face h3{font-size:24px;font-weight:800;margin:14px 0}
+.face p{margin:0;font-size:15px;color:var(--mute)}
+.back p{color:#fff}
+.face .more{margin-top:auto;font-size:13px;font-weight:700}
+</style>
+<section id="research"><div class="wrap">
+  <div class="reveal"><span class="kicker">Research</span><h2>Thesis, <mark>monographs</mark>, poster.</h2><p style="color:var(--mute);max-width:56ch;margin-top:20px">Tap a card to flip it and see how the study was done.</p></div>
+  <div class="flips" id="flips"></div>
+</div></section>
 
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8" id="certifications-container">
-                    <!-- Injected via JS -->
-                </div>
-            </div>
-        </section>
+<style>
+#gallery{overflow:hidden}
+.stage{height:520px;perspective:1100px;display:flex;align-items:center;justify-content:center;margin-top:30px;cursor:grab;touch-action:pan-y;user-select:none}
+.ring3d{position:relative;width:230px;height:300px;transform-style:preserve-3d}
+.gi{position:absolute;inset:0;border-radius:20px;overflow:hidden;cursor:pointer;backface-visibility:hidden;-webkit-backface-visibility:hidden;border:4px solid #fff;box-shadow:0 30px 50px -30px rgba(13,20,38,.5);padding:0;background:#fff}
+.gi img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+.gctl{display:flex;justify-content:center;gap:12px;margin-top:10px}
+.gctl button{width:52px;padding:0}
+.lb{position:fixed;inset:0;z-index:99;background:rgba(13,20,38,.86);display:none;align-items:center;justify-content:center;padding:20px}
+.lb.on{display:flex}
+.lb figure{margin:0;max-width:min(1000px,100%);text-align:center}
+.lb img{max-width:100%;max-height:76vh;border-radius:16px;display:block;margin:0 auto}
+.lb figcaption{color:#fff;margin-top:14px;font-weight:500}
+.lb button{position:absolute;background:#fff;border:0;width:48px;height:48px;border-radius:50%;font:800 20px Manrope,sans-serif;cursor:pointer}
+@media(max-width:600px){.stage{height:400px}.ring3d{width:170px;height:225px}}
+</style>
+<section id="gallery"><div class="wrap">
+  <div class="reveal"><span class="kicker">Gallery</span><h2>Life in the <mark>field</mark>.</h2><p style="color:var(--mute);max-width:56ch;margin-top:20px">Drag to spin. Tap a photo to open it. Respondents’ faces are blurred for their privacy.</p></div>
+  <div class="stage reveal" id="stage"><div class="ring3d" id="ring3d"></div></div>
+  <div class="gctl"><button class="btn" id="gprev" aria-label="Previous photo">←</button><button class="btn" id="gnext" aria-label="Next photo">→</button></div>
+</div>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer"><figure><img id="lbimg" alt=""><figcaption id="lbcap"></figcaption></figure>
+<button id="lbx" style="top:20px;right:20px" aria-label="Close">×</button><button id="lbp" style="left:20px;top:50%" aria-label="Previous">←</button><button id="lbn" style="right:20px;top:50%" aria-label="Next">→</button></div>
+</section>
 
-        <!-- Academy Section -->
-        <section id="academy" class="py-40 px-10 border-t border-slate-100 bg-[#fcfcf9]">
-            <div class="max-w-[1400px] mx-auto grid lg:grid-cols-2 gap-32 items-center">
-                <div class="reveal space-y-16">
-                    <div>
-                        <h2 class="text-[11px] font-black text-teal-600 uppercase tracking-[0.5em] mb-4">Academic Background</h2>
-                        <h3 class="text-6xl md:text-8xl font-black text-slate-900 tracking-tighter leading-none italic">The Roots.</h3>
-                    </div>
-                    <div class="space-y-8">
-                        <div class="p-12 bg-white border border-slate-100 rounded-[3rem] hover:border-teal-500/30 transition-all group hover:shadow-xl">
-                            <h4 class="text-2xl md:text-3xl font-bold text-slate-900 italic group-hover:text-teal-600 leading-tight underline decoration-teal-500/20 underline-offset-8">"Understanding Student Politics: Drivers of Change"</h4>
-                            <p class="text-xs text-slate-400 mt-8 uppercase font-black tracking-widest flex items-center gap-4">
-                               <span class="h-[2px] w-8 bg-teal-500"></span> Research Monograph · Dr. Joydeb Garai
-                            </p>
-                        </div>
-                        <div class="p-12 bg-white border border-slate-100 rounded-[3rem] hover:border-teal-500/30 transition-all group hover:shadow-xl">
-                            <h4 class="text-2xl md:text-3xl font-bold text-slate-900 italic group-hover:text-teal-600 leading-tight underline decoration-teal-500/20 underline-offset-8">"Changing Patterns of Urban Housing Societies"</h4>
-                            <p class="text-xs text-slate-400 mt-8 uppercase font-black tracking-widest flex items-center gap-4">
-                               <span class="h-[2px] w-8 bg-teal-500"></span> PhD Research Asst. · Tazrin-A-Jakea
-                            </p>
-                        </div>
-                    </div>
-                </div>
+<style>
+#edu{background:#fff;border-top:1px solid var(--line)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px}
+.list{margin-top:30px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;padding:20px 0;border-bottom:1px solid var(--line);transition:padding .3s}
+.row:hover{padding-left:10px}
+.row b{display:block}
+.row span{color:var(--mute);font-size:15px}
+.row i{font-style:normal;color:var(--blue);font-weight:700;font-size:14px;white-space:nowrap}
+@media(max-width:860px){.two{grid-template-columns:1fr}}
+</style>
+<section id="edu"><div class="wrap two">
+  <div class="reveal"><span class="kicker">Education</span><h2>Learning.</h2>
+    <div class="list">
+      <div class="row"><div><b>MSS in Sociology</b><span>University of Chittagong</span></div><i>2026 – 2027</i></div>
+      <div class="row"><div><b>BSS (Honours) in Sociology</b><span>University of Chittagong · result awaited</span></div><i>2026</i></div>
+      <div class="row"><div><b>HSC, Science · GPA 5.00</b><span>Lions School and College, Rangpur</span></div><i>2021</i></div>
+    </div>
+  </div>
+  <div class="reveal"><span class="kicker">Training</span><h2>Certified.</h2><div class="list" id="train"></div></div>
+</div></section>
 
-                <div class="reveal p-16 bg-slate-900 text-white rounded-[5rem] relative overflow-hidden group shadow-2xl">
-                    <i data-lucide="graduation-cap" class="absolute top-0 right-0 p-12 text-teal-500 opacity-20 group-hover:rotate-12 transition-transform w-[300px] h-[300px] -mt-10 -mr-10"></i>
-                    <div class="relative z-10">
-                        <h4 class="text-6xl font-black tracking-tighter mb-4 leading-[0.9]">BSS IN<br />SOCIOLOGY</h4>
-                        <p class="text-xl font-bold uppercase tracking-[0.2em] text-teal-400 mb-10 italic underline decoration-white/20 underline-offset-8">University of Chittagong</p>
-                        <p class="text-slate-300 text-lg font-medium leading-relaxed mb-16 italic">Sociology Major. Focusing on demographic statistics, ethnographic research, and sociological framework.</p>
-                        <div class="grid grid-cols-2 gap-10 pt-12 border-t border-white/10">
-                            <div>
-                                <p class="text-[11px] font-black text-slate-500 uppercase tracking-widest mb-2">Leadership</p>
-                                <p class="font-black text-xl italic uppercase text-white">General Sec. · USAF</p>
-                            </div>
-                            <div>
-                                <p class="text-[11px] font-black text-slate-500 uppercase tracking-widest mb-2">IELTS Score</p>
-                                <p class="font-black text-3xl text-teal-400 italic">6.5 <span class="text-xs font-bold">(B2)</span></p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+<style>
+#contact{text-align:center;padding:150px 0;overflow:hidden}
+#contact h2{font-size:clamp(56px,11vw,150px)}
+.mail{display:inline-block;margin:34px 0 20px;font:800 clamp(20px,3.4vw,40px) Archivo,sans-serif;color:var(--blue);word-break:break-all;text-decoration:none}
+.contacts{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+#copied{display:block;min-height:22px;color:var(--blue);font-weight:700;font-size:14px;margin-top:14px}
+.orbit{position:absolute;left:50%;top:50%;border:1.5px dashed var(--line);border-radius:50%;transform:translate(-50%,-50%);animation:spin 40s linear infinite;pointer-events:none}
+.orbit i{position:absolute;top:-9px;left:50%;width:18px;height:18px;border-radius:4px;background:var(--lime)}
+.orbit.b i{background:var(--blue);border-radius:50%}
+@keyframes spin{to{transform:translate(-50%,-50%) rotate(360deg)}}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mute);font-size:14px;background:#fff}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+</style>
+<section id="contact">
+  <div class="orbit" style="width:min(640px,90vw);height:min(640px,90vw)"><i></i></div>
+  <div class="orbit b" style="width:min(960px,130vw);height:min(960px,130vw);animation-duration:60s;animation-direction:reverse"><i></i></div>
+  <div class="wrap reveal" style="position:relative">
+    <span class="kicker">Contact</span>
+    <h2>Let's <mark>work</mark><br>together.</h2>
+    <a class="mail" href="mailto:mdshihab.shu@gmail.com">mdshihab.shu@gmail.com</a>
+    <div class="contacts">
+      <button class="btn main magnet" id="copy" type="button">Copy email</button>
+      <a class="btn magnet" href="https://linkedin.com/in/mdshihabbabu" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn magnet" href="https://www.facebook.com/mdshihab.shu" target="_blank" rel="noopener">Facebook</a>
+      <a class="btn magnet" href="Shihab_Babu_Short_CV.pdf" target="_blank" rel="noopener">Short CV</a>
+    </div>
+    <span id="copied" aria-live="polite"></span>
+  </div>
+</section>
+<footer><div class="wrap"><span>© 2026 Md Shihab Babu</span><span>Chattogram, Bangladesh</span></div></footer>
 
-        <!-- Contact -->
-        <section id="contact" class="py-80 px-10 relative bg-white">
-            <div class="max-w-5xl mx-auto text-center relative z-10">
-                <div class="reveal">
-                    <h2 class="text-7xl md:text-[12rem] font-black text-slate-900 tracking-tighter mb-20 italic leading-none">Let's connect<span class="text-teal-500">.</span></h2>
-                    <div class="flex flex-col items-center gap-16">
-                        <a href="mailto:mdshihab.001001@gmail.com" class="group text-3xl md:text-7xl font-black text-teal-600 hover:text-slate-900 transition-all underline decoration-slate-900/5 underline-offset-[24px] hover:decoration-teal-500">
-                            mdshihab.001001@gmail.com
-                        </a>
-                        
-                        <div class="flex gap-20 pt-20">
-                            <a href="https://linkedin.com/in/mdshihabbabu" target="_blank" class="flex flex-col items-center gap-6 text-slate-300 hover:text-teal-600 transition-all group">
-                                <i data-lucide="linkedin" class="w-12 h-12"></i>
-                                <span class="text-[11px] font-black uppercase tracking-[0.4em] opacity-0 group-hover:opacity-100 transition-opacity text-slate-900">LinkedIn</span>
-                            </a>
-                            <a href="https://www.facebook.com/mdshihab.shu" target="_blank" class="flex flex-col items-center gap-6 text-slate-300 hover:text-teal-600 transition-all group">
-                                <i data-lucide="facebook" class="w-12 h-12"></i>
-                                <span class="text-[11px] font-black uppercase tracking-[0.4em] opacity-0 group-hover:opacity-100 transition-opacity text-slate-900">Facebook</span>
-                            </a>
-                        </div>
-                        <div class="flex items-center gap-4 text-slate-400 font-mono text-sm uppercase tracking-[0.6em] pt-40 border-t border-slate-100 mt-20">
-                           <i data-lucide="map-pin" class="text-teal-600 w-6 h-6"></i> Chittagong, Bangladesh
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
+<script src="three.min.js"></script>
+<script src="bd-districts.js"></script>
+<script>
+{
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
-    <footer class="py-20 bg-[#fcfcf9] text-center border-t border-slate-100">
-        <p class="text-[11px] font-black uppercase tracking-[1.5em] text-slate-300 italic">
-            Researcher · Sociologist · Academic Leader
-        </p>
-    </footer>
+/* ---------- data ---------- */
+const orgs = ['UNICEF','Save the Children','World Vision','WaterAid','Terre des hommes','ESCP Business School','YPSA','Inspira','Data Scape','CQR','NewVision','DSK'];
+const jobs = [
+  {d:'Dec 2026', w:'ESCP Business School, Berlin', t:'Microfinance Ecosystem in Bangladesh', r:'Research Assistant', p:'Interviewed community members, NGO field staff and senior leaders for an international team from Germany, Spain and the US.', f:['intl','ra','qual']},
+  {d:'Nov 2026', w:'NewVision Solutions', t:'Sun Flame Market Survey', r:'Data Collector', p:'Surveyed 45 consumers in Chattogram on KoboCollect and recorded field observations.', f:['survey']},
+  {d:'Oct 2026', w:'Inspira Advisory', t:'Gender Gap in Finance', r:'Data Enumerator', p:'Structured interviews with women-led businesses in Chattogram, 8–10 completed surveys a day.', f:['survey']},
+  {d:'Apr 2026 – now', w:'University of Chittagong', t:'RA to Prof. Dr. Masud Al Kamal', r:'Research Assistant', p:'Literature review, thematic framework, interview transcription, interview logs and data management.', f:['ra','qual']},
+  {d:'Nov 2025 – now', w:'University of Chittagong', t:'PhD Research, Urban Housing Societies', r:'Research Assistant (PhD Research)', p:'Literature review, qualitative coding, thematic analysis and thesis writing for Tazrin-A-Jakea.', f:['ra','qual']},
+  {d:'Feb – Mar 2026', w:'WaterAid · DSK', t:'WASH for Urban Poor (WASH4UP)', r:'Field Research Assistant', p:'Qualitative and quantitative endline data in low-income settlements of Chattogram City Corporation.', f:['intl','survey','qual']},
+  {d:'Dec 2025', w:'Save the Children · YPSA', t:'AHP Phase IV Endline', r:'Team Supervisor', p:'Supervised around 25 enumerators collecting household data in Rohingya camps and host communities.', f:['intl','lead','survey']},
+  {d:'Dec 2025', w:'UNICEF · MoWCA', t:'VACW & Harmful Practices Evaluation', r:'Qualitative Data Collector', p:'KIIs, FGDs, IDIs and case studies for a national mid-term evaluation.', f:['intl','qual']},
+  {d:'Dec 2025', w:'Inspira Advisory', t:'NM International Market Research', r:'Qualitative Data Collector', p:'KIIs and IDIs with consumers, retailers, wholesalers and dealers across five upazilas.', f:['qual']},
+  {d:'Nov 2025', w:'Data Scape · YPSA', t:'Hazardous Child Labour Endline', r:'Qualitative Moderator', p:'Moderated 10+ KIIs, FGDs and case studies in Sitakunda and Muradpur.', f:['qual']},
+  {d:'Sep 2025', w:'Inspira · CWASA · WaterAid', t:'Water Utility Satisfaction Survey', r:'Field Supervisor', p:'Supervised 12 enumerators across residential, commercial, institutional and low-income areas.', f:['intl','lead','survey']},
+  {d:'May 2025', w:'Terre des hommes · CQR', t:'SPIRIT Project, Kurigram', r:'Data Enumerator', p:'Completed around 50 surveys in Kurigram Sadar, Chilmari and Ulipur.', f:['intl','survey']},
+  {d:'Feb 2025', w:'World Vision · CQR', t:'Child Safety Net Project', r:'Team Leader', p:'Led a 14-member team in Ukhiya and Teknaf and personally completed 170+ surveys.', f:['intl','lead','survey']},
+  {d:'Mar 2024', w:'Digitally Right', t:'Right to Information Act Study', r:'Data Enumerator', p:'Field data on public awareness and use of the RTI Act in Bangladesh.', f:['survey']},
+  {d:'Sep 2023', w:'Dept. of Sociology, CU', t:'Climate Vulnerability, New Fishery Ghat', r:'Enumerator & Report Writer', p:'Data later used in a peer-reviewed study in Progress in Disaster Science (Elsevier, 2024).', f:['survey']},
+  {d:'Aug 2023 – Mar 2024', w:'GAOTek Inc.', t:'Country Leader, HR Operations', r:'Country Leader', p:'Supervised 8 squad leaders, 16 assistant squad leaders and 116+ interns.', f:['lead']}
+];
+const research = [
+  {t:'MSS thesis · Oct 2026 – ongoing', h:'Climate-Induced Livelihood Vulnerability and Dadon Dependence among Small-Scale Fishers', p:'Supervisor: Prof. Dr. Joydeb Garai', b:'A qualitative, multi-site study at New and Old Fishery Ghat, Chattogram, planning around 40 semi-structured interviews with fishers, boat owners and dadon providers.'},
+  {t:'Research monograph · May – Oct 2026', h:'Tourism-Induced Environmental Degradation: Evidence from Jaflong', p:'Team Coordinator & Co-Lead · Supervisor: Dr. Hanif Miah', b:'Case study design with in-depth interviews, observation checklists, transect walks and resource mapping, analysed with hybrid thematic analysis.'},
+  {t:'Research monograph · Dec 2024 – Feb 2025', h:'Understanding Student Politics: Drivers of Change and Political Engagement', p:'Supervisor: Prof. Dr. Joydeb Garai', b:'Online survey of 71 university students, with descriptive statistics, cross-tabulation and correlation analysis.'},
+  {t:'Poster · NSCDR, April 2026', h:'P-STGNN: Rainfall Forecasting in the Bangladesh Delta', p:'National Seminar on Climate and Disaster Resilience, University of Dhaka', b:'Co-author of a poster on a physics-aware graph neural network for multi-station rainfall forecasting. DOI 10.13140/RG.2.2.13115.99368'}
+];
+const training = [
+  ['Award of Excellence','Qualitative Research Methodology workshop, CU'],
+  ['Fundamentals of Social Research','HREM Center, CU · Nov 2026'],
+  ['Safeguarding Policy','World Vision · Terre des hommes'],
+  ['SPSS Workshop (2 months)','Bangladesh Research Society'],
+  ['Scientific Writing','BIIHR'],
+  ['Excel & Cognitive Empowerment','UNICEF & Passport to Earning']
+];
+const photos = [
+  ['gallery/w1.jpg','Taking notes during an interview, Rohingya camps'],
+  ['gallery/e1.jpg','Home interview, ESCP microfinance study','100%'],
+  ['gallery/w2.jpg','Household interview, WASH4UP endline, Chattogram'],
+  ['gallery/w3.jpg','Recording answers on my phone, Kurigram'],
+  ['gallery/w4.jpg','Office interview, Chattogram','100%'],
+  ['gallery/w5.jpg','Survey under the trees, Rohingya camps'],
+  ['gallery/w6.jpg','Checking a water connection, CWASA survey, Chattogram'],
+  ['gallery/w7.jpg','Household survey, WASH4UP, Chattogram'],
+  ['gallery/w8.jpg','Field conversation, Cox\'s Bazar'],
+  ['gallery/g5.jpg','Cycling between villages, Kurigram'],
+  ['gallery/g13.jpg','Walking to the next household, Kurigram'],
+  ['gallery/g6.jpg','Low-income settlement, WASH4UP, Chattogram'],
+  ['gallery/g1.jpg','River crossing during SPIRIT fieldwork, Kurigram'],
+  ['gallery/w9.jpg','Going through the day\'s forms, Cox\'s Bazar'],
+  ['gallery/e2.jpg','At the YPSA office, ESCP microfinance study','0%'],
+  ['gallery/e3.jpg','With the team at a DSK office, ESCP microfinance study','58%'],
+  ['gallery/e4.jpg','Nobel Peace Prize 2006 citation for Grameen Bank, ESCP microfinance study'],
+  ['gallery/g17.jpg','Team meeting in Dhaka, VACW evaluation, MoWCA and UNICEF','15%'],
+  ['gallery/g2.jpg','Field team in the Rohingya camps, Cox\'s Bazar'],
+  ['gallery/g18.jpg','Field team, Urban Disaster and Health'],
+  ['gallery/g16.jpg','Team on the Cox\'s Bazar coast','100%']
+];
+/* new order on every visit: a fieldwork photo opens, and photos from one project never sit side by side */
+{
+  const sets = {w1:1,w5:1,g2:1, w3:2,g5:2,g13:2,g1:2, w2:3,w4:3,w6:3,w7:3,g6:3, w8:4,w9:4,g16:4, e1:5,e2:5,e3:5,e4:5, g17:6,g18:7};
+  const id = p => p[0].slice(8, -4), n = photos.length;
+  for (let t = 0; t < 3000; t++) {
+    for (let a = n - 1; a > 0; a--) { const b = Math.floor(Math.random() * (a + 1)); [photos[a], photos[b]] = [photos[b], photos[a]]; }
+    if (/^(w|e1)/.test(id(photos[0])) && photos.every((p, k) => sets[id(p)] !== sets[id(photos[(k + 1) % n])])) break;
+  }
+}
+/* icons drawn for this page */
+const IC = {
+  mic:'<rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3.5"/>',
+  talk:'<circle cx="8" cy="10" r="3"/><path d="M2.5 21a5.5 5.5 0 0 1 11 0M14.5 3H22v6h-3.5L16 11V9h-1.500z"/>',
+  group:'<circle cx="12" cy="7" r="2.7"/><circle cx="4.800" cy="10" r="2.100"/><circle cx="19.200" cy="10" r="2.100"/><path d="M7 20a5 5 0 0 1 10 0M1.500 18.500a3.400 3.400 0 0 1 4.300-3.300M22.500 18.500a3.400 3.400 0 0 0-4.300-3.300"/>',
+  folder:'<path d="M3 5h6l2 2.500h10V19H3zM8 13.500h8"/>',
+  chat:'<path d="M2.500 3.500h12v8H8l-3 3v-3H2.500zM18 8.500h3.500v8.500H19v3.500L15.500 17H10v-2"/>',
+  eye:'<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
+  route:'<circle cx="5" cy="19" r="2"/><circle cx="19" cy="5" r="2"/><path d="M7 19h8a3.500 3.500 0 0 0 0-7H9a3.500 3.500 0 0 1 0-7h8"/>',
+  map:'<path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14"/>',
+  layers:'<path d="M12 2.500l9 5-9 5-9-5zM3 12l9 5 9-5M3 16.500l9 5 9-5"/>',
+  tag:'<path d="M3 3h8l10 10-8 8L3 11z"/><circle cx="7.500" cy="7.500" r="1.200"/>',
+  wave:'<path d="M3 10v4M7 6v12M11 9v6M15 6h6M15 12h6M15 18h4"/>',
+  home:'<path d="M3 11l9-8 9 8M5.500 9.500V20.500h13V9.500M9 14l2.200 2.200L15 12.500"/>',
+  clip:'<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.500h6V4M9 10h6M9 14.500h6"/>',
+  check:'<path d="M12 2.500l8 3v6c0 5-3.500 8.500-8 10-4.500-1.500-8-5-8-10v-6zM8.500 12l2.500 2.500 4.500-5"/>',
+  grid:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9.500h18M9 4v16M15 9.500V20"/>',
+  scatter:'<path d="M3 3v18h18M7 17L19 6"/><circle cx="9" cy="11" r="1"/><circle cx="14" cy="14" r="1"/><circle cx="13" cy="7" r="1"/>',
+  bars:'<path d="M3 21h18M6 21v-6M12 21V9M18 21V4"/>',
+  venn:'<circle cx="9" cy="12" r="6"/><circle cx="15" cy="12" r="6"/>',
+  phone:'<rect x="6.500" y="2.500" width="11" height="19" rx="2.500"/><path d="M9.500 11l1.800 1.800L14.500 9.500M11 18.500h2"/>',
+  cloud:'<path d="M7 18.500a4.500 4.500 0 0 1-.5-9A6 6 0 0 1 18 10.500a4 4 0 0 1-.5 8zM12 11v5M10 13l2-2 2 2"/>',
+  sigma:'<path d="M18 7V4H6l7 8-7 8h12v-3"/>',
+  table:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9.500h18M3 15h18M12 9.500V20"/>',
+  list:'<circle cx="5" cy="6" r="1.500"/><circle cx="5" cy="12" r="1.500"/><circle cx="5" cy="18" r="1.500"/><path d="M10 6h11M10 12h11M10 18h7"/>',
+  book:'<path d="M12 6c-2-1.700-5-2-9-2v14c4 0 7 .3 9 2 2-1.700 5-2 9-2V4c-4 0-7 .3-9 2zM12 6v14"/>',
+  quote:'<path d="M4 17c3-1 4-3 4-6H4V6h6v5c0 4-2 7-5 8M14 17c3-1 4-3 4-6h-4V6h6v5c0 4-2 7-5 8"/>',
+  brush:'<path d="M20.500 3.500L10 14M9.500 13.500c-3 0-3.500 2-3.500 4 0 1.500-1 2.500-3 3 5 1.500 9.500 0 9.500-4 0-1.500-1.200-3-3-3z"/>',
+  flag:'<path d="M5 21.500V3h13l-3 4.500 3 4.500H5"/>',
+  truck:'<path d="M2 6h12v11H2zM14 10h4.500L22 13.500V17h-8"/><circle cx="7" cy="18" r="2"/><circle cx="17.500" cy="18" r="2"/>',
+  hand:'<path d="M12 20.500S3.500 15.500 3.500 9.300A4.500 4.500 0 0 1 12 7a4.500 4.500 0 0 1 8.500 2.300C20.500 15.500 12 20.500 12 20.500z"/>',
+  search:'<circle cx="10.500" cy="10.500" r="7"/><path d="M16 16l5.500 5.500M7.500 9h6M7.500 12.500h4"/>',
+  pen:'<path d="M4 20l1-5L16 4l4 4L9 19zM13.500 6.500l4 4"/>'
+};
+const ico = k => `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${IC[k]}</svg>`;
+/* logo files supplied by Shihab; tools without a file keep their drawn icon */
+const LOGO = {Zotero: 'logos/zotero.png', 'Google Forms': 'logos/google-forms.png', KoboToolbox: 'logos/kobotoolbox.png', SurveyCTO: 'logos/surveycto.png', SPSS: 'logos/spss.png', Mendeley: 'logos/mendeley.png'};
+const tile = k => LOGO[k[2]] ? `<i class="lg"><img src="${LOGO[k[2]]}" alt=""></i>` : `<i>${ico(k[1])}</i>`;
+const groups = [
+  {k:'qual', i:'mic', n:'Qualitative', s:'My strong zone', core:true},
+  {k:'quant', i:'bars', n:'Quantitative', s:'Surveys and basic statistics'},
+  {k:'tools', i:'phone', n:'Software and apps', s:'Data collection, analysis, references'},
+  {k:'field', i:'flag', n:'Field and writing', s:'Supervision, safeguarding, reports'}
+];
+const skills = [
+  ['qual','mic','KII','Key informant interviews for the VACW evaluation, the Hazardous Child Labour endline and NM International.'],
+  ['qual','talk','IDI','In-depth interviews for the VACW evaluation, NM International and the Jaflong study.'],
+  ['qual','group','FGD','Group discussions for the VACW evaluation and the Hazardous Child Labour endline.'],
+  ['qual','folder','Case Study','Case studies for the VACW evaluation and the Hazardous Child Labour endline.'],
+  ['qual','chat','Moderation','Qualitative Moderator on the Hazardous Child Labour endline, Sitakunda and Muradpur.'],
+  ['qual','eye','Observation','Observation checklists at Jaflong and field observation in the Sun Flame market survey.'],
+  ['qual','route','Transect Walk','Used in the Jaflong study on tourism and the environment.'],
+  ['qual','map','Resource Mapping','Used in the Jaflong study on tourism and the environment.'],
+  ['qual','layers','Thematic Analysis','PhD research on urban housing societies, and hybrid thematic analysis for the Jaflong study.'],
+  ['qual','tag','Coding','Qualitative coding for PhD research on urban housing societies.'],
+  ['qual','wave','Transcription','Interview transcription and interview logs as a research assistant, University of Chittagong.'],
+  ['quant','home','Household Survey','170+ surveys on the Child Safety Net Project and around 50 on SPIRIT in Kurigram.'],
+  ['quant','clip','Survey Design','Online survey of 71 university students for the student politics monograph.'],
+  ['quant','bars','Descriptive Statistics','Used in the student politics monograph.'],
+  ['quant','grid','Cross-tabulation','Used in the student politics monograph.'],
+  ['quant','scatter','Correlation','Used in the student politics monograph.'],
+  ['quant','check','Data Quality','Checking data while supervising survey teams.'],
+  ['quant','venn','Mixed Methods','Qualitative and quantitative endline data for WASH4UP.'],
+  ['tools','phone','KoboToolbox','Mobile data collection, including the Sun Flame survey on KoboCollect.'],
+  ['tools','cloud','SurveyCTO','Mobile survey data collection.'],
+  ['tools','sigma','SPSS','Two-month SPSS workshop, Bangladesh Research Society.'],
+  ['tools','table','Excel','Data management, with training from UNICEF and Passport to Earning.'],
+  ['tools','list','Google Forms','Online questionnaires.'],
+  ['tools','book','Zotero','References and citations.'],
+  ['tools','quote','Mendeley','References and citations.'],
+  ['tools','brush','Canva','Visual design.'],
+  ['field','flag','Team Supervision','Around 25 enumerators on AHP Phase IV and 12 on the water utility survey.'],
+  ['field','truck','Field Logistics','Field coordination as Team Leader and Team Supervisor.'],
+  ['field','hand','Safeguarding','Safeguarding training from World Vision and Terre des hommes.'],
+  ['field','search','Literature Review','For two research assistant roles at the University of Chittagong.'],
+  ['field','pen','Report Writing','Enumerator and report writer on the New Fishery Ghat study.']
+];
+const lab = [
+  {i:'mic', n:'Interviews', k:'qual', h:'KII and IDI', p:'One-to-one interviews with community members, NGO staff and senior leaders, from the VACW evaluation to the ESCP microfinance study.'},
+  {i:'group', n:'FGD', k:'qual', h:'Focus group discussion', p:'Moderated 10+ KIIs, FGDs and case studies in Sitakunda and Muradpur.'},
+  {i:'eye', n:'Field notes', k:'qual', h:'Observation', p:'Observation checklists, transect walks and resource mapping for the Jaflong study.'},
+  {i:'tag', n:'Coding', k:'qual', h:'Thematic analysis', p:'Coding transcripts into themes for PhD research on urban housing societies.'},
+  {i:'phone', n:'Survey', k:'quant', h:'Household survey', p:'170+ surveys on the Child Safety Net Project and around 50 on SPIRIT in Kurigram.'},
+  {i:'bars', n:'Statistics', k:'quant', h:'Descriptive statistics', p:'Cross-tabulation and correlation from a survey of 71 university students.'}
+];
+const places = [
+  {n:'Chattogram', d:'Chittagong', c:'#2F5BFF', z:4.6, w:['WASH4UP endline','CWASA satisfaction survey','ESCP microfinance study','Hazardous Child Labour endline','NM International market research','MSS thesis, Fishery Ghat (ongoing)'],
+   pins:[['Chattogram City',22.335,91.83],['Sitakunda',22.617,91.661],['Hathazari',22.505,91.808],['Fatikchhari',22.687,91.789],['Raozan',22.535,91.92],['Rangunia',22.465,92.088],['Anowara',22.233,91.883]]},
+  {n:"Cox's Bazar", d:"Cox's Bazar", c:'#FF6A3D', z:3.2, w:['AHP Phase IV, Rohingya camps','Child Safety Net Project'], pins:[['Ukhiya',21.22,92.10],['Teknaf',20.87,92.29]]},
+  {n:'Kurigram', d:'Kurigram', c:'#19D3A2', z:4, w:['SPIRIT project, char villages'], pins:[['Kurigram Sadar',25.807,89.636],['Ulipur',25.66,89.62],['Chilmari',25.55,89.69]]},
+  {n:'Sylhet', d:'Sylhet', c:'#C6F432', z:3.6, w:['Tourism and environment monograph'], pins:[['Jaflong',25.163,92.018]]}
+];
 
-    <!-- Data & Interactive Logic -->
-    <script>
-        // --- Data Definitions ---
-        const metrics = [
-            { val: "116+", label: "Interns Managed" },
-            { val: "6.5", label: "IELTS Band (B2)" },
-            { val: "12+", label: "Field Operations" },
-            { val: "BSS", label: "Sociology Grad" }
-        ];
+/* ---------- render ---------- */
+const nameEl = document.getElementById('name');
+let ci = 0;
+nameEl.querySelectorAll('[data-t]').forEach(el => { el.innerHTML = [...el.dataset.t].map(c => `<span class="ch" style="animation-delay:${(ci++ * .06 + .3).toFixed(2)}s">${c === ' ' ? '&nbsp;' : esc(c)}</span>`).join(''); });
+nameEl.setAttribute('aria-label', 'Md Shihab Babu');
+const mqHtml = orgs.map(o => `<span>${esc(o)}</span>`).join('');
+document.getElementById('mq').innerHTML = mqHtml + mqHtml;
+const track = document.getElementById('track');
+track.innerHTML = jobs.map((j,i) => `<article class="job glass" data-f="${j.f.join(' ')}"><div class="top"><span class="who">${esc(j.w)}</span><span>${esc(j.d)}</span></div><h3>${esc(j.t)}</h3><div class="rr"><span class="r">${esc(j.r)}</span>${j.f.includes('intl') ? '<span class="intl">International</span>' : ''}</div><p>${esc(j.p)}</p><span class="n">${String(i+1).padStart(2,'0')}</span></article>`).join('');
+document.getElementById('flips').innerHTML = research.map(r => `<div class="flip reveal" tabindex="0" role="button" aria-label="Flip card: ${esc(r.h)}"><div class="in"><div class="face front"><span class="t">${esc(r.t)}</span><h3>${esc(r.h)}</h3><p>${esc(r.p)}</p><span class="more">Tap for the method →</span></div><div class="face back"><span class="t">Method</span><p style="margin-top:14px;font-size:17px">${esc(r.b)}</p><span class="more">Tap to flip back</span></div></div></div>`).join('');
+document.getElementById('train').innerHTML = training.map(([a,b]) => `<div class="row"><div><b>${esc(a)}</b><span>${esc(b)}</span></div></div>`).join('');
+document.getElementById('places').innerHTML = places.map(p => `<button type="button" class="place glass" style="--c:${p.c}" aria-expanded="false"><span class="hd"><i></i><b>${esc(p.n)}</b><em>${p.w.length} ${p.w.length > 1 ? 'projects' : 'project'}</em></span><span class="more"><span>${p.w.map(x => `<span>${esc(x)}</span>`).join('')}</span></span></button>`).join('');
 
-        const framework = [
-            { title: "Quantitative", icon: "binary", skills: ["Kobo Tool Box", "Survey CTO", "SPSS Analysis", "MS Excel", "Google Forms"] },
-            { title: "Qualitative", icon: "fingerprint", skills: ["FGD Moderation", "KII Interviewing", "Transcription", "Case Studies", "IDIs"] },
-            { title: "Leadership", icon: "layers", skills: ["Team Logistics", "Negotiation", "Safeguarding", "Staff Supervision", "Field Ops"] }
-        ];
+/* ---------- curtain page transitions ---------- */
+const curtain = document.getElementById('curtain');
+document.querySelectorAll('a.jump').forEach(a => a.addEventListener('click', e => {
+  const target = document.querySelector(a.getAttribute('href'));
+  if (!target) return;
+  e.preventDefault();
+  if (reduce) { target.scrollIntoView(); return; }
+  curtain.classList.remove('go'); void curtain.offsetWidth; curtain.classList.add('go');
+  setTimeout(() => { target.scrollIntoView({behavior: 'instant'}); }, 480);
+  setTimeout(() => curtain.classList.remove('go'), 1150);
+}));
 
-        const experiences = [
-            { date: "2026", title: "WASH for Urban Poor", inst: "Water Aid | DSK", role: "Field Research Assistant", desc: "Coordinating Qualitative and Quantitative data collection in slum areas of Chittagong City Corporation.", impact: "Clinical demographic mapping and WASH infrastructure assessment in urban high-density environments.", tags: ["Quantitative", "Urban Sociology"] },
-            { date: "2025", title: "AHP IV Project", inst: "Save The Children | YPSA", role: "Team Supervisor", desc: "Leading Quantitative Data Collection for Australia's foreign ministry funded initiatives.", impact: "Managed teams across Rohingya Camp and Host Community populations in Cox's Bazar.", tags: ["Rohingya Response", "Leadership"] },
-            { date: "2025", title: "National VACW & HP", inst: "UNICEF | MoWCA", role: "Qualitative Data Collector", desc: "Mid-term Evaluation of the National Program for Prevention of Violence against Children and Women.", impact: "Expert execution of KII, FGD, Case Studies, and IDIs for major policy evaluation.", tags: ["Child Protection", "UNICEF"] },
-            { date: "2025", title: "Detergent Survey", inst: "Inspira Advisory", role: "Qualitative Data Collector", desc: "Large-scale household survey across Anowara, Hathazari, Fatikchari, Raozan and Rangunia.", impact: "Clinical attention to detail in high-volume household consumer research.", tags: ["Market Research", "Household Survey"] },
-            { date: "2025", title: "Hazardous Labour", inst: "YPSA | Swiss Solidarity", role: "Moderator", desc: "Focused on protecting children from hazardous labour in the dried fish and metal factory sectors.", impact: "Moderator for Qualitative Data Collection (KII, FGD, CS, OR) in Sitakund and Muradpur.", tags: ["Labour Rights", "Moderation"] },
-            { date: "2025", title: "Utility Satisfaction", inst: "CWASA | Water Aid", role: "Field Supervisor", desc: "Conducting utility services satisfaction surveys in key CWASA catchment areas.", impact: "Supervising 10+ enumerators across Residential, Commercial, and Institutional sectors.", tags: ["Utility Services", "Team Lead"] },
-            { date: "2025", title: "SPIRIT Project", inst: "Terre des hommes | BTS", role: "Data Enumerator", desc: "Sports for Protection, Resilience and Transformation (SPIRIT) data collection.", impact: "Covered Kurigram Sadar, Chilmari, and Ulipur with rigorous methodological detail.", tags: ["Resilience", "Data Enumeration"] },
-            { date: "2025", title: "Child Safety Net", inst: "World Vision Int.", role: "Team Leader", desc: "Data Enumerator & Team Leader for complex field initiatives in Ukhiya and Teknaf.", impact: "Ensuring data integrity in high-stakes refugee response environments.", tags: ["CSNP", "Leadership"] },
-            { date: "2024", title: "RTI Act Project", inst: "Digitally Rights", role: "Data Enumerator", desc: "National enumeration on the implementation of the RTI Act in Bangladesh.", impact: "Mapping transparency and information accessibility across public sectors.", tags: ["Civic Rights", "Governance"] },
-            { date: "23-24", title: "Global HR Ops", inst: "GAOTek Inc.", role: "Country Leader", desc: "Supervised 8 Squad Leaders, 16 Assistant Squad Leaders, and more than 116 interns.", impact: "Managed large-scale remote operations and strategic team development.", tags: ["HR Intern", "Management"] }
-        ];
+/* ---------- reveal + counters ---------- */
+const revealObs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); revealObs.unobserve(e.target); } }), {threshold: .12});
+document.querySelectorAll('.reveal').forEach((el,i) => { el.style.transitionDelay = (i % 4) * .08 + 's'; revealObs.observe(el); });
+const countObs = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  const el = e.target, to = +el.dataset.to, t0 = performance.now(), dur = reduce ? 0 : 1600;
+  const step = now => { const k = dur ? Math.min(1, (now - t0) / dur) : 1; el.textContent = Math.round(to * (1 - (1 - k) ** 3)); if (k < 1) requestAnimationFrame(step); };
+  requestAnimationFrame(step); countObs.unobserve(el);
+}), {threshold: .6});
+document.querySelectorAll('.count').forEach(el => countObs.observe(el));
 
-        const certifications = [
-            { title: "Qualitative Research Methodology", org: "University of Chittagong", type: "Workshop", icon: "award" },
-            { title: "SPSS Analysis (2 Months)", org: "Bangladesh Research Society", type: "Workshop", icon: "award" },
-            { title: "Safeguarding Policy", org: "World Vision", type: "Training", icon: "shield-check" },
-            { title: "Safeguarding Policy", org: "terre des hommes", type: "Training", icon: "shield-check" },
-            { title: "Scientific Writing", org: "BIIHR", type: "Training", icon: "shield-check" },
-            { title: "Cognitive Empowerment", org: "UNICEF & P2E", type: "Course", icon: "cpu" },
-            { title: "Workplace Productivity", org: "UNICEF & P2E", type: "Course", icon: "cpu" },
-            { title: "Functional Grammar", org: "Mentors'", type: "Course", icon: "cpu" }
-        ];
+/* ---------- cursor, nav, progress, magnet, tilt ---------- */
+const cur = document.getElementById('cur'), ringC = document.getElementById('ring');
+let mxp = -100, myp = -100, rx = -100, ry = -100;
+addEventListener('pointermove', e => { if (e.pointerType !== 'mouse') return; mxp = e.clientX; myp = e.clientY; cur.style.transform = `translate(${mxp}px,${myp}px) translate(-50%,-50%)`; }, {passive: true});
+document.addEventListener('pointerover', e => ringC.classList.toggle('big', !!e.target.closest('a,button,.flip,.place,.gi')));
+const nav = document.getElementById('nav'), bar = document.getElementById('bar');
+if (!reduce) document.querySelectorAll('.magnet').forEach(el => {
+  el.addEventListener('pointermove', e => { if (e.pointerType !== 'mouse') return; const r = el.getBoundingClientRect(); el.style.transform = `translate(${(e.clientX - r.left - r.width/2) * .3}px,${(e.clientY - r.top - r.height/2) * .4}px)`; });
+  el.addEventListener('pointerleave', () => el.style.transform = '');
+});
+const tilt = (el, max) => {
+  if (reduce) return;
+  el.addEventListener('pointermove', e => {
+    if (e.pointerType !== 'mouse') return;
+    const r = el.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+    el.style.transform = `perspective(900px) rotateY(${(x - .5) * max}deg) rotateX(${(.5 - y) * max}deg)`;
+    el.style.setProperty('--x', x * 100 + '%'); el.style.setProperty('--y', y * 100 + '%');
+  });
+  el.addEventListener('pointerleave', () => el.style.transform = '');
+};
+tilt(document.getElementById('tilt'), 18);
+{ const bf = document.getElementById('bframe'); if (!reduce) { bf.addEventListener('pointermove', e => { if (e.pointerType !== 'mouse') return; const r = bf.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height; bf.style.transform = `rotateY(${(x - .5) * 16}deg) rotateX(${(.5 - y) * 12}deg)`; }); bf.addEventListener('pointerleave', () => bf.style.transform = ''); } }
+track.querySelectorAll('.job').forEach(c => tilt(c, 12));
 
-        // --- Render Data to DOM ---
-        document.getElementById('metrics-container').innerHTML = metrics.map(m => `
-            <div class="reveal group p-12 bg-[#fcfcf9] border border-teal-600/5 rounded-[3rem] hover:border-teal-500/30 transition-all hover:shadow-xl hover:shadow-teal-600/5">
-                <p class="text-6xl font-black text-slate-900 group-hover:text-teal-600 transition-colors mb-2 tracking-tighter">${m.val}</p>
-                <p class="text-[10px] font-black text-slate-400 uppercase tracking-[0.4em]">${m.label}</p>
-            </div>
-        `).join('');
+/* ---------- horizontal work scroll ---------- */
+const work = document.getElementById('work'), prog = document.getElementById('prog');
+const wide = () => innerWidth > 860;
+const sizeWork = () => {
+  if (!wide()) { work.style.height = ''; track.style.transform = ''; return; }
+  const extra = Math.max(0, track.scrollWidth - innerWidth);
+  work.style.height = (innerHeight + extra) + 'px';
+};
+const moveWork = () => {
+  if (!wide()) return;
+  const r = work.getBoundingClientRect(), extra = Math.max(0, track.scrollWidth - innerWidth);
+  const k = Math.min(1, Math.max(0, -r.top / Math.max(1, work.offsetHeight - innerHeight)));
+  track.style.transform = `translateX(${-k * extra}px)`; prog.style.width = k * 100 + '%';
+};
+document.querySelectorAll('.chips button').forEach(btn => btn.addEventListener('click', () => {
+  document.querySelectorAll('.chips button').forEach(b => { b.classList.toggle('on', b === btn); b.setAttribute('aria-pressed', b === btn); });
+  const f = btn.dataset.f;
+  track.querySelectorAll('.job').forEach(c => c.classList.toggle('hide', f !== 'all' && !c.dataset.f.split(' ').includes(f)));
+  sizeWork(); moveWork();
+}));
+addEventListener('resize', () => { sizeWork(); moveWork(); });
+document.fonts && document.fonts.ready.then(() => { sizeWork(); moveWork(); });
+sizeWork();
+addEventListener('scroll', () => {
+  nav.classList.toggle('solid', scrollY > 30);
+  const h = document.documentElement.scrollHeight - innerHeight;
+  bar.style.width = (h > 0 ? scrollY / h * 100 : 0) + '%';
+  moveWork();
+}, {passive: true});
 
-        document.getElementById('framework-container').innerHTML = framework.map(box => `
-            <div class="reveal p-16 bg-white border border-teal-600/5 rounded-[4rem] hover:border-teal-500/20 transition-all group hover:shadow-2xl shadow-teal-900/5">
-                <div class="mb-12 group-hover:scale-110 transition-transform"><i data-lucide="${box.icon}" class="w-12 h-12 text-teal-600"></i></div>
-                <h4 class="text-xl font-black uppercase tracking-[0.2em] text-slate-900 mb-10">${box.title}</h4>
-                <div class="flex flex-wrap gap-3">
-                    ${box.skills.map(s => `<span class="px-4 py-2 bg-slate-50 text-[11px] font-bold text-slate-600 rounded-xl border border-slate-200 uppercase tracking-tighter group-hover:border-teal-200">${s}</span>`).join('')}
-                </div>
-            </div>
-        `).join('');
+/* ---------- flips ---------- */
+document.querySelectorAll('.flip').forEach(el => {
+  const go = () => el.classList.toggle('on');
+  el.addEventListener('click', go);
+  el.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
+});
 
-        document.getElementById('experiences-container').innerHTML = experiences.map((exp, i) => `
-            <div class="reveal accordion-card group cursor-pointer rounded-[3.5rem] border border-slate-200 bg-white hover:border-teal-500/40 transition-all duration-500" onclick="toggleAccordion(this)">
-                <div class="p-10 md:p-16 flex flex-col md:flex-row items-center justify-between gap-12">
-                    <div class="flex items-center gap-12 w-full md:w-auto">
-                        <span class="text-2xl font-mono font-bold text-slate-300 idx-number">0${i+1}</span>
-                        <div>
-                            <h4 class="text-3xl md:text-5xl font-black tracking-tighter leading-tight text-slate-700 group-hover:text-teal-600 transition-colors title-text">${exp.title}</h4>
-                            <p class="text-xs font-bold uppercase tracking-[0.2em] mt-3 text-slate-400 inst-text">${exp.inst}</p>
-                        </div>
-                    </div>
-                    <div class="flex items-center gap-10 w-full md:w-auto justify-between md:justify-end">
-                        <span class="text-xs font-black uppercase tracking-widest text-slate-400 date-text">${exp.date}</span>
-                        <div class="p-4 rounded-full border border-slate-200 text-slate-300 group-hover:text-teal-500 icon-wrapper flex items-center justify-center">
-                            <span class="icon-plus block"><i data-lucide="plus" class="w-7 h-7"></i></span>
-                            <span class="icon-minus hidden"><i data-lucide="minus" class="w-7 h-7"></i></span>
-                        </div>
-                    </div>
-                </div>
-                <div class="accordion-content">
-                    <div class="p-10 md:p-16 pt-0 border-t border-slate-100 mt-2">
-                        <div class="grid lg:grid-cols-2 gap-20 py-16">
-                            <div class="space-y-8">
-                                <p class="text-[11px] font-black uppercase tracking-widest text-teal-600 opacity-60">Mission Summary</p>
-                                <p class="text-2xl md:text-4xl font-serif italic text-slate-700 leading-relaxed">"${exp.desc}"</p>
-                                <div class="flex flex-wrap gap-3 pt-6">
-                                    ${exp.tags.map(t => `<span class="px-6 py-2 bg-teal-50 rounded-full text-[10px] font-black uppercase tracking-widest text-teal-700 border border-teal-100">${t}</span>`).join('')}
-                                </div>
-                            </div>
-                            <div class="p-12 bg-slate-50 rounded-[3rem] border border-slate-100 space-y-10">
-                                <div>
-                                    <p class="text-[11px] font-black uppercase tracking-widest text-slate-400 mb-6">Professional Designation</p>
-                                    <p class="text-2xl font-black text-slate-900 uppercase tracking-tighter italic">${exp.role}</p>
-                                </div>
-                                <div>
-                                    <p class="text-[11px] font-black uppercase tracking-widest text-slate-400 mb-6">Methodological Impact</p>
-                                    <div class="flex items-start gap-6">
-                                        <div class="p-3 bg-teal-600 text-white rounded-xl shadow-lg shadow-teal-600/20"><i data-lucide="target"></i></div>
-                                        <p class="text-slate-600 text-lg italic font-medium leading-relaxed">${exp.impact}</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        `).join('');
+/* ---------- copy email ---------- */
+document.getElementById('copy').addEventListener('click', async () => {
+  const out = document.getElementById('copied');
+  try { await navigator.clipboard.writeText('mdshihab.shu@gmail.com'); out.textContent = 'Email copied'; }
+  catch (err) { out.textContent = 'Copy failed. The address is mdshihab.shu@gmail.com'; }
+  setTimeout(() => out.textContent = '', 2600);
+});
 
-        document.getElementById('certifications-container').innerHTML = certifications.map(cert => `
-            <div class="reveal group p-10 bg-[#fcfcf9] border border-slate-100 rounded-[3rem] hover:border-teal-500/30 transition-all flex flex-col items-center text-center hover:shadow-xl shadow-teal-900/5">
-                <div class="mb-10 p-5 bg-teal-50 rounded-3xl text-teal-600 group-hover:scale-110 transition-transform border border-teal-100">
-                    <i data-lucide="${cert.icon}" class="w-8 h-8"></i>
-                </div>
-                <p class="text-sm font-black uppercase tracking-[0.1em] text-slate-900 mb-3 leading-tight min-h-[40px]">${cert.title}</p>
-                <p class="text-[10px] font-bold text-teal-600 uppercase tracking-[0.2em] mb-6 italic">${cert.org}</p>
-                <span class="text-[9px] font-black uppercase tracking-widest px-4 py-1.5 bg-slate-100 rounded-full text-slate-500">${cert.type}</span>
-            </div>
-        `).join('');
+/* ---------- international work ---------- */
+const intl = [
+  {n:'ESCP Business School', r:'Research Assistant', t:'Microfinance Ecosystem in Bangladesh', p:'Interviewed community members, NGO field staff and senior leaders for a research team from Germany, Spain and the US.', g:['December 2026','Berlin, Germany'], arcs:true},
+  {n:'UNICEF', r:'Qualitative Data Collector', t:'VACW and Harmful Practices Evaluation', p:'KIIs, FGDs, IDIs and case studies for a national mid-term evaluation with MoWCA.', g:['December 2025']},
+  {n:'Save the Children', r:'Team Supervisor', t:'AHP Phase IV Endline, with YPSA', p:'Supervised around 25 enumerators in Rohingya camps and host communities.', g:['December 2025']},
+  {n:'World Vision', r:'Team Leader', t:'Child Safety Net Project, with CQR', p:'Led a 14-member team in Ukhiya and Teknaf and personally completed 170+ surveys.', g:['February 2025']},
+  {n:'WaterAid', r:'Field Research Assistant', t:'WASH for Urban Poor (WASH4UP), with DSK', p:'Qualitative and quantitative endline data in low-income settlements of Chattogram.', g:['February – March 2026']},
+  {n:'Terre des hommes', r:'Data Enumerator', t:'SPIRIT Project, with CQR', p:'Completed around 50 surveys in Kurigram Sadar, Chilmari and Ulipur.', g:['May 2025']}
+];
+let gi = 0, gT = 0;
+const gorgs = document.getElementById('gorgs'), gnow = document.getElementById('gnow');
+gorgs.innerHTML = intl.map(o => `<button type="button">${esc(o.n)}</button>`).join('');
+const showIntl = i => { gi = i; gT = performance.now(); [...gorgs.children].forEach((b, k) => b.setAttribute('aria-pressed', k === i)); const o = intl[i]; gnow.innerHTML = `<div class="o">${esc(o.n)}</div><div><b>${esc(o.t)}</b><p>${esc(o.p)}</p><em>${esc(o.r)}</em>${o.g.map(x => `<em>${esc(x)}</em>`).join('')}</div>`; };
+[...gorgs.children].forEach((b, i) => b.addEventListener('click', () => showIntl(i)));
+showIntl(0);
+/* land dots, 2.5 degree grid from Natural Earth 110m */
+const LAND = '37ecfe03ffe000000060ffffff0f0.f3e533c1ffe0000fc005ffffffff8.fffff1e1fe00003ffaffbfffffff8.ffffb7c0f00e007bdfffffffffff8.fffe0e00700001e7ffffffffffff8.fffe07a0000001f2ffffffffffff0.ffff83f0000030e7fffffffffff00.fffff7fc0000509fffffffffffe00.7ffff7fc00003bfffffffffffffc0.3fffffd400000ffffffffffffffc0.1fffffe000000fffeffffffffff40.1fffffa000000f9f0e7fffffffe40.1fffff8000007c6f277fffffff880.1ffffe0000007005ff3ffffff5000.0ffffc00000031a5ffbffffffd080.0ffffc0000003f801ffffffff0400.03fff00000007fec3ffffffff8000.02fe900000007fffbf7ffffff8000.01fc00000001ffffdf3ffffff8000.007800000003ffffffa1fffff0000.003808000003ffffeff0ffffc0000.003cc1800003ffffe7f03e3e80000.000f80000003fffff7c0383e00000.0000e0000003fffffb00380f00000.000020800003fffffc00100302000.000013f00001ffffff80100200000.000007f80000ffffff00080802000.000003ff000041ffff00001430000.000007ff000000fffe00000870000.00000fff800000fff800000cf8400.00000ffff800007ff800000668d80.00000ffffc00007ff00000020c0e8.000007fffe00003ff0000000400d0.000007fffc00003ff800000000008.000003fff800003ff800000000640.000001fff800007ff980000003e60.000000fff800007fe300000007fe0.000000fff000003fc30000000fff0.000000ffe000003fe30000003fff8.000000ff8000003fc00000003fff8.000000ff8000001fc00000003fff8.000000ff0000001f800000001fff8.000000fe0000000f000000001c3f8.000001fc0000000000000000000f8.000001f8000000000000000000050'.split('.').map(r => [...r].map(c => parseInt(c, 16).toString(2).padStart(4, '0')).join(''));
+const wc = document.getElementById('world'), wx = wc.getContext('2d');
+let wBase = null, WW = 0, WH = 0, wVis = false, wArc = 0, wSeen = 0;
+const wp = (lon, lat) => { const nar = innerWidth <= 860, a = nar ? -125 : -130, b = nar ? 125 : 150, k = WW / (b - a); return [(lon - a) * k, WH * .6 - (lat - 18) * k]; };
+const sizeWorld = () => {
+  const d = Math.min(devicePixelRatio, 2); WW = wc.clientWidth; WH = wc.clientHeight; if (!WW) return; wc.width = WW * d; wc.height = WH * d; wx.setTransform(d, 0, 0, d, 0, 0);
+  wBase = document.createElement('canvas'); wBase.width = wc.width; wBase.height = wc.height; const q = wBase.getContext('2d'); q.scale(d, d); q.fillStyle = 'rgba(255,255,255,.42)'; q.beginPath();
+  const st = wp(2.5, 0)[0] - wp(0, 0)[0], r = st * .3;
+  LAND.forEach((row, y) => [...row].forEach((c, x) => { if (c === '1') { const [X, Y] = wp(-130 + x * 2.5, 72 - y * 2.5); q.moveTo(X + r, Y); q.arc(X, Y, r, 0, 7); } })); q.fill();
+};
+new ResizeObserver(sizeWorld).observe(wc); sizeWorld();
+new IntersectionObserver(es => { wVis = es[0].isIntersecting; if (wVis && !wSeen) { wSeen = 1; gT = performance.now(); } }, {threshold: .15}).observe(wc);
+const BD = [91.8, 22.4], team = [['Germany', 13.4, 52.5, 1], ['Spain', -3.7, 40.4, -1], ['United States', -98, 39.5, 1]];
+if (!reduce) { const gm = wc.parentElement; gm.addEventListener('pointermove', e => { if (e.pointerType !== 'mouse') return; const r = gm.getBoundingClientRect(); wc.style.transform = `rotateY(${((e.clientX - r.left) / r.width - .5) * 12}deg) rotateX(${(.5 - (e.clientY - r.top) / r.height) * 10}deg)`; }); gm.addEventListener('pointerleave', () => wc.style.transform = ''); }
+const wLabel = (txt, x, y, a, dark) => { wx.globalAlpha = a; wx.font = '800 ' + (WW < 600 ? 12 : 15) + 'px Archivo, sans-serif'; const w = wx.measureText(txt).width + 18, h = WW < 600 ? 22 : 27; x = Math.min(WW - w / 2 - 2, Math.max(w / 2 + 2, x)); wx.fillStyle = dark ? '#0D1426' : '#fff'; wx.beginPath(); wx.moveTo(x - w / 2 + h / 2, y - h / 2); wx.arc(x + w / 2 - h / 2, y, h / 2, -Math.PI / 2, Math.PI / 2); wx.arc(x - w / 2 + h / 2, y, h / 2, Math.PI / 2, Math.PI * 1.5); wx.fill(); wx.fillStyle = dark ? '#C6F432' : '#0D1426'; wx.textAlign = 'center'; wx.textBaseline = 'middle'; wx.fillText(txt, x, y + 1); wx.globalAlpha = 1; };
+const drawWorld = now => {
+  if (!wVis || !wBase) return;
+  wx.clearRect(0, 0, WW, WH); wx.drawImage(wBase, 0, 0, WW, WH);
+  const on = !!intl[gi].arcs, T = (now - gT) / 1000, b = wp(...BD);
+  wArc += ((on ? 1 : 0) - wArc) * .1;
+  const pul = reduce ? .4 : (now / 1600) % 1; wx.strokeStyle = '#C6F432';
+  [pul, (pul + .5) % 1].forEach(f => { wx.globalAlpha = (1 - f) * .9; wx.lineWidth = 2; wx.beginPath(); wx.arc(b[0], b[1], 6 + f * (on ? 22 : 44), 0, 7); wx.stroke(); }); wx.globalAlpha = 1;
+  if (wArc > .02) team.forEach(([n, lo, la, side], i) => {
+    const e = wp(lo, la), d = Math.hypot(e[0] - b[0], e[1] - b[1]), m = [(b[0] + e[0]) / 2, Math.min(b[1], e[1]) - d * .2], f = reduce ? 1 : Math.min(1, Math.max(0, (T - .2 - i * .35) / 1.1)), k = 1 - (1 - f) ** 3;
+    const at = u => [(1-u)*(1-u)*b[0] + 2*(1-u)*u*m[0] + u*u*e[0], (1-u)*(1-u)*b[1] + 2*(1-u)*u*m[1] + u*u*e[1]];
+    wx.globalAlpha = wArc; wx.strokeStyle = '#C6F432'; wx.lineWidth = WW < 600 ? 2 : 3; wx.beginPath(); for (let s = 0; s <= 40; s++) { const q = at(s / 40 * k); s ? wx.lineTo(...q) : wx.moveTo(...q); } wx.stroke();
+    if (f === 1) { wx.fillStyle = '#C6F432'; wx.beginPath(); wx.arc(e[0], e[1], WW < 600 ? 5 : 7, 0, 7); wx.fill(); if (!reduce) { const q = at((now / 2600 + i * .3) % 1); wx.fillStyle = '#fff'; wx.beginPath(); wx.arc(q[0], q[1], WW < 600 ? 3.500 : 5, 0, 7); wx.fill(); } wLabel(n, e[0] - (side < 0 ? 14 : 0), e[1] + (side < 0 ? 26 : i ? 28 : -28), wArc); }
+    wx.globalAlpha = 1;
+  });
+  wx.fillStyle = '#FF6A3D'; wx.strokeStyle = '#fff'; wx.lineWidth = 3; wx.beginPath(); wx.arc(b[0], b[1], WW < 600 ? 6 : 9, 0, 7); wx.fill(); wx.stroke();
+  wLabel('Bangladesh', b[0], b[1] + 32, 1, true);
+};
 
-        // Initialize Lucide Icons after content injection
-        lucide.createIcons();
+/* ---------- hero lab switches ---------- */
+const dock = document.getElementById('dock'), lcard = document.getElementById('lcard'), labOn = lab.map((_, i) => i === 0);
+dock.innerHTML = lab.map(l => `<button type="button" role="switch" aria-checked="false">${ico(l.i)}<b>${esc(l.n)}</b></button>`).join('');
+const dockB = [...dock.children];
+const showLab = i => { const l = lab[i]; lcard.innerHTML = i < 0 ? '<h3 style="margin:0">Pick a research tool</h3><p>Tap an object above to see how I have used it.</p>' : `<span class="k ${l.k}">${l.k === 'qual' ? 'Qualitative' : 'Quantitative'}</span><h3>${esc(l.h)}</h3><p>${esc(l.p)}</p>`; };
+let labLast = [0];
+const setLab = (i, v) => { labOn[i] = v; dockB[i].setAttribute('aria-checked', v); labLast = labLast.filter(x => x !== i); if (v) labLast.push(i); showLab(labLast.length ? labLast[labLast.length - 1] : -1); };
+dockB.forEach((b, i) => b.addEventListener('click', () => setLab(i, !labOn[i])));
+setLab(0, true);
 
-        // --- Interaction Logic ---
-        
-        // Navbar Scroll Effect
-        const navbar = document.getElementById('navbar');
-        window.addEventListener('scroll', () => {
-            if (window.scrollY > 20) {
-                navbar.classList.add('bg-white/80', 'backdrop-blur-2xl', 'py-4', 'border-b', 'border-teal-600/10', 'shadow-sm');
-                navbar.classList.remove('bg-transparent', 'py-10', 'border-transparent');
-            } else {
-                navbar.classList.remove('bg-white/80', 'backdrop-blur-2xl', 'py-4', 'border-b', 'border-teal-600/10', 'shadow-sm');
-                navbar.classList.add('bg-transparent', 'py-10', 'border-transparent');
-            }
-        });
+/* ---------- methods: four moving panels, any one opens to full size ---------- */
+const gBox = document.getElementById('groups'), mgrid = document.getElementById('mgrid');
+gBox.innerHTML = groups.map(g => `<button type="button" aria-expanded="false" aria-controls="mgrid" class="gtog g-${g.k}${g.core ? ' core' : ''}"><i>${ico(g.i)}</i><span><b>${esc(g.n)}</b><em>${esc(g.s)}</em></span></button>`).join('');
+mgrid.innerHTML = groups.map((g, i) => `<div class="mp g-${g.k}" style="--x:${i % 2};--y:${i >> 1}"><div class="hd">${esc(g.n)}${g.core ? '<small>My strong zone</small>' : ''}</div><button type="button" class="xb" aria-label="Open ${esc(g.n)}"><svg class="ic a" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7"/></svg><svg class="ic b" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg><span>Close</span></button><div class="ms">${skills.filter(k => k[0] === g.k).map(k => `<button type="button" class="sk" tabindex="-1">${tile(k)}<span>${esc(k[2])}</span></button>`).join('')}</div><div class="md" aria-live="polite"></div></div>`).join('');
+const fib = (n, i) => { const y = 1 - (i + .5) / n * 2, rr = Math.sqrt(1 - y * y), th = i * Math.PI * (3 - Math.sqrt(5)); return [Math.cos(th) * rr, y, Math.sin(th) * rr]; };
+let openP = -1;
+const panels = [...mgrid.children].map((el, i) => {
+  const list = skills.filter(k => k[0] === groups[i].k), ms = el.querySelector('.ms'), its = [...ms.children], md = el.querySelector('.md');
+  const o = {el, ms, its, md, xb: el.querySelector('.xb'), pts: its.map((_, k) => fib(its.length, k)), ax: .3, ay: i, vx: 0, vy: .004, drag: null, hov: false, dir: i % 2 ? -1 : 1};
+  o.show = k => { its.forEach((b, n) => b.classList.toggle('sel', n === k)); const a = list[k]; md.innerHTML = `${tile(a)}<div><b>${esc(a[2])}</b><span>${esc(a[3])}</span></div>`; };
+  o.show(0);
+  el.addEventListener('click', () => { if (openP !== i) openPanel(i); });
+  o.xb.addEventListener('click', e => { e.stopPropagation(); openPanel(openP === i ? -1 : i); });
+  el.addEventListener('pointerenter', e => o.hov = e.pointerType === 'mouse'); el.addEventListener('pointerleave', () => o.hov = false);
+  ms.addEventListener('pointerdown', e => { if (openP !== i) return; o.drag = {x: e.clientX, y: e.clientY, m: 0, el: e.target.closest('.sk')}; ms.setPointerCapture(e.pointerId); });
+  ms.addEventListener('pointermove', e => { const d = o.drag; if (!d) return; const dx = e.clientX - d.x, dy = e.clientY - d.y; d.m += Math.abs(dx) + Math.abs(dy); o.vy = -dx * .004; o.vx = dy * .0015; d.x = e.clientX; d.y = e.clientY; });
+  ms.addEventListener('pointerup', () => { const d = o.drag; o.drag = null; if (d && d.el && d.m < 8) o.show(its.indexOf(d.el)); });
+  ms.addEventListener('pointercancel', () => o.drag = null);
+  ms.addEventListener('click', e => { const b = e.target.closest('.sk'); if (b && e.detail === 0 && openP === i) o.show(its.indexOf(b)); });
+  return o;
+});
+const openPanel = i => {
+  openP = i; mgrid.classList.toggle('has', i >= 0);
+  panels.forEach((o, k) => { const on = k === i; o.el.classList.toggle('open', on); o.xb.setAttribute('aria-label', (on ? 'Close ' : 'Open ') + groups[k].n); o.xb.tabIndex = i < 0 || on ? 0 : -1; o.its.forEach(b => b.tabIndex = on ? 0 : -1); gBox.children[k].setAttribute('aria-expanded', on); });
+  fitPanel();
+};
+const fitPanel = () => { const r = mgrid.getBoundingClientRect(); if (openP >= 0 && r.bottom > innerHeight) scrollBy({top: Math.min(r.bottom - innerHeight + 14, r.top - 84), behavior: reduce ? 'auto' : 'smooth'}); };
+[...gBox.children].forEach((b, i) => b.addEventListener('click', () => openPanel(openP === i ? -1 : i)));
+addEventListener('keydown', e => { if (e.key === 'Escape' && openP >= 0) { const g = gBox.children[openP]; openPanel(-1); if (mgrid.contains(document.activeElement)) g.focus({preventScroll: true}); } });
+let mVis = false; new IntersectionObserver(es => mVis = es[0].isIntersecting).observe(mgrid);
+const drawSphere = () => {
+  if (!mVis) return;
+  const dims = panels.map(o => [o.ms.clientWidth, o.ms.clientHeight]);
+  panels.forEach((o, i) => {
+    const [W, H] = dims[i], mini = W < 330, open = openP === i; if (openP >= 0 && !open && +getComputedStyle(o.el).opacity < .02) return;
+    o.el.classList.toggle('mini', mini);
+    const RX = mini ? W * .5 - 26 : Math.min(W * .5 - (W < 500 ? 72 : 105), 430), RY = Math.max(20, H * .5 - 24), base = W > 900 ? 1.05 : W < 500 ? .92 : .86;
+    o.ay += o.vy; o.ax += o.vx; if (!o.drag) { o.vy += ((reduce ? 0 : open ? (o.hov ? .0008 : .0028) : o.hov ? .011 : .005) * o.dir - o.vy) * .05; o.vx *= .94; o.ax += (.3 - o.ax) * .01; }
+    const cy = Math.cos(o.ay), sy = Math.sin(o.ay), cx = Math.cos(o.ax), sx = Math.sin(o.ax);
+    o.pts.forEach((p, n) => {
+      let x = p[0] * cy - p[2] * sy, z = p[0] * sy + p[2] * cy, y = p[1] * cx - z * sx; z = p[1] * sx + z * cx;
+      const f = (z + 1) / 2, st = o.its[n].style;
+      st.transform = `translate(-50%,-50%) translate3d(${x * RX}px,${y * RY}px,0) scale(${base * (.66 + f * .4)})`; st.opacity = Math.min(1, .3 + f * 1.3); st.zIndex = Math.round(f * 100); st.pointerEvents = open && z > -.5 ? 'auto' : 'none';
+    });
+  });
+};
 
-        // Scroll Reveal Animations
-        const revealObserver = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('active');
-                }
-            });
-        }, { threshold: 0.1 });
+/* ---------- 3D gallery ---------- */
+const ring3d = document.getElementById('ring3d'), stage = document.getElementById('stage');
+ring3d.innerHTML = photos.map((p,i) => `<button class="gi" data-i="${i}" aria-label="Open photo: ${esc(p[1])}"><img src="${p[0]}" alt="${esc(p[1])}" loading="lazy" style="object-position:${p[2] || '50%'} 50%"></button>`).join('');
+const gis = [...ring3d.children], step = 360 / gis.length;
+let gRot = 0, gVel = 0, gDrag = null, gMoved = 0, gTarget = null, gR = 400;
+const placeRing = () => { gR = Math.round(ring3d.offsetWidth / 2 / Math.tan(Math.PI / gis.length)) + 30; gis.forEach((g,i) => g.style.transform = `rotateY(${i * step}deg) translateZ(${gR}px)`); };
+placeRing(); addEventListener('resize', placeRing);
+stage.addEventListener('pointerdown', e => { gDrag = e.clientX; gMoved = 0; gTarget = null; stage.setPointerCapture(e.pointerId); });
+stage.addEventListener('pointermove', e => { if (gDrag === null) return; const d = e.clientX - gDrag; gMoved += Math.abs(d); gVel = d * .25; gRot += gVel; gDrag = e.clientX; });
+const gEnd = e => { if (gDrag !== null && gMoved < 6) { const b = document.elementFromPoint(e.clientX, e.clientY)?.closest('.gi'); if (b) openLb(+b.dataset.i); } gDrag = null; };
+stage.addEventListener('pointerup', gEnd); stage.addEventListener('pointercancel', () => gDrag = null);
+gis.forEach(g => g.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openLb(+g.dataset.i); } }));
+const snapTo = dir => { const cur = Math.round(-gRot / step); gTarget = -(cur + dir) * step; };
+document.getElementById('gprev').addEventListener('click', () => snapTo(-1));
+document.getElementById('gnext').addEventListener('click', () => snapTo(1));
+const drawRing = () => {
+  if (gTarget !== null) { gRot += (gTarget - gRot) * .1; if (Math.abs(gTarget - gRot) < .05) { gRot = gTarget; gTarget = null; } }
+  else if (gDrag === null) { gVel *= .95; gRot += gVel + (reduce ? 0 : -.08); }
+  ring3d.style.transform = `translateZ(${-gR - 120}px) rotateY(${gRot}deg)`;
+};
+const lb = document.getElementById('lb'), lbimg = document.getElementById('lbimg'), lbcap = document.getElementById('lbcap');
+let lbi = 0, lastFocus = null;
+const showLb = i => { lbi = (i + photos.length) % photos.length; lbimg.src = photos[lbi][0]; lbimg.alt = photos[lbi][1]; lbcap.textContent = photos[lbi][1]; };
+const openLb = i => { lastFocus = document.activeElement; showLb(i); lb.classList.add('on'); document.getElementById('lbx').focus(); };
+const closeLb = () => { lb.classList.remove('on'); lastFocus && lastFocus.focus(); };
+document.getElementById('lbx').addEventListener('click', closeLb);
+document.getElementById('lbp').addEventListener('click', () => showLb(lbi - 1));
+document.getElementById('lbn').addEventListener('click', () => showLb(lbi + 1));
+lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+addEventListener('keydown', e => { if (!lb.classList.contains('on')) return; if (e.key === 'Escape') closeLb(); if (e.key === 'ArrowLeft') showLb(lbi - 1); if (e.key === 'ArrowRight') showLb(lbi + 1); });
 
-        document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+/* ---------- three.js scenes ---------- */
+let tickHero = () => {}, tickMap = () => {};
+const visibleOf = el => { const st = {v: true}; new IntersectionObserver(es => st.v = es[0].isIntersecting).observe(el); return st; };
+if (window.THREE) {
+  /* hero shapes */
+  const c1 = document.getElementById('shapes');
+  const r1 = new THREE.WebGLRenderer({canvas: c1, antialias: true, alpha: true});
+  r1.setPixelRatio(Math.min(devicePixelRatio, 2));
+  const s1 = new THREE.Scene(), cam1 = new THREE.PerspectiveCamera(40, 1, .1, 100);
+  cam1.position.set(0, 0, 10);
+  s1.add(new THREE.HemisphereLight(0xffffff, 0xdfe6fb, .8));
+  const dl = new THREE.DirectionalLight(0xffffff, .5); dl.position.set(4, 6, 8); s1.add(dl);
+  
+  const grp = new THREE.Group(); s1.add(grp);
+  const mat = (c, o = {}) => new THREE.MeshPhysicalMaterial(Object.assign({color: c, roughness: .25, metalness: .05, clearcoat: 1, clearcoatRoughness: .15}, o));
+  {
+  const C = {blue: 0x2f5bff, lime: 0xc6f432, mint: 0x19d3a2, coral: 0xff6a3d, ink: 0x18213a, white: 0xffffff, grey: 0xc3ccdf};
+  const rrect = (w, h, r) => { const s = new THREE.Shape(), x = -w / 2, y = -h / 2; s.moveTo(x + r, y); s.lineTo(x + w - r, y); s.quadraticCurveTo(x + w, y, x + w, y + r); s.lineTo(x + w, y + h - r); s.quadraticCurveTo(x + w, y + h, x + w - r, y + h); s.lineTo(x + r, y + h); s.quadraticCurveTo(x, y + h, x, y + h - r); s.lineTo(x, y + r); s.quadraticCurveTo(x, y, x + r, y); return s; };
+  const ext = (shape, d, c, b = .02) => { const g = new THREE.ExtrudeGeometry(shape, {depth: d, bevelEnabled: b > 0, bevelSize: b, bevelThickness: b, bevelSegments: 4, curveSegments: 14}); g.translate(0, 0, -d / 2); return new THREE.Mesh(g, mat(c)); };
+  const slab = (w, h, d, r, c, b) => ext(rrect(w, h, Math.min(r, w / 2, h / 2) * .999), d, c, b);
+  const at = (m, x, y, z, par) => { m.position.set(x, y, z); par.add(m); return m; };
+  const ball = (r, c) => new THREE.Mesh(new THREE.SphereGeometry(r, 28, 20), mat(c));
+  const rod = (r, l, c, r2) => new THREE.Mesh(new THREE.CylinderGeometry(r, r2 === undefined ? r : r2, l, 28), mat(c));
+  const ease = x => { x = Math.min(1, Math.max(0, x)); return x * x * (3 - 2 * x); };
+  const builders = [
+    /* voice recorder: the level meter runs while it is on */
+    g0 => {
+      const g = at(new THREE.Group(), 0, -.16, 0, g0);
+      at(slab(.92, 1.75, .26, .2, C.blue, .04), 0, 0, 0, g);
+      at(slab(.7, .62, .03, .08, C.ink), 0, .36, .17, g);
+      const bars = [...Array(9)].map((_, i) => at(slab(.036, .4, .02, .018, C.lime, .004), -.26 + i * .065, .36, .21, g));
+      const btn = at(rod(.17, .08, C.coral), 0, -.38, .19, g); btn.rotation.x = Math.PI / 2;
+      [-.3, .3].forEach(x => { const b = at(rod(.075, .06, C.white), x, -.38, .18, g); b.rotation.x = Math.PI / 2; });
+      [-.16, 0, .16].forEach(x => at(ball(.032, C.ink), x, -.7, .17, g));
+      const top = at(rod(.13, .16, C.ink), -.2, .95, 0, g), tip = at(ball(.15, C.grey), -.2, 1.05, 0, g); top.scale.z = tip.scale.z = .8;
+      const waves = [0, 1, 2].map(() => { const m = new THREE.Mesh(new THREE.TorusGeometry(.3, .018, 8, 48), new THREE.MeshBasicMaterial({color: C.coral, transparent: true})); return at(m, -.2, 1.05, 0, g); });
+      return (k, t) => {
+        bars.forEach((b, i) => b.scale.y = .12 + k * (.25 + .62 * Math.abs(Math.sin(t * (3 + i * .37) + i * 1.1))));
+        btn.position.z = .19 - k * .035; btn.material.emissive.setHex(C.coral); btn.material.emissiveIntensity = k * (.35 + .35 * Math.sin(t * 5));
+        waves.forEach((w, i) => { const f = (t * .55 + i / 3) % 1; w.scale.setScalar(.7 + f * .8); w.material.opacity = k * (1 - f) * .8; w.visible = k > .02; });
+      };
+    },
+    /* speech bubbles: a third voice joins and everybody talks */
+    g => {
+      const bubble = (w, h, c, dc, left) => {
+        const o = new THREE.Group(), s = rrect(w, h, .2), tail = new THREE.Shape(), d = left ? -1 : 1;
+        tail.moveTo(d * w * .12, -h / 2 + .06); tail.lineTo(d * w * .36, -h / 2 - .26); tail.lineTo(d * w * .38, -h / 2 + .06); tail.closePath();
+        o.add(ext(s, .16, c, .035), ext(tail, .13, c, .03)); o.dots = [-1, 0, 1].map(i => at(ball(.062, dc), i * .2, 0, .13, o)); g.add(o); return o;
+      };
+      const a = bubble(1.25, .78, C.lime, C.ink, true), b = bubble(1.1, .7, C.blue, C.white, false), c = bubble(.9, .6, C.coral, C.white, true);
+      return (k, t) => {
+        a.position.set(-.16 - k * .16, .3 + k * .22, .12); b.position.set(.24 + k * .16, -.32 - k * .06, -.12); c.position.set(-.42 * k, -.45 - .42 * k, .3 * k); c.scale.setScalar(Math.max(.001, k)); c.visible = k > .02;
+        [a, b, c].forEach((o, n) => o.dots.forEach((d, i) => d.position.y = k * .09 * Math.max(0, Math.sin(t * 6 - i * .8 - n * 2))));
+      };
+    },
+    /* field notebook: opens and the notes are written */
+    g => {
+      const o = new THREE.Group(); g.add(o);
+      at(slab(1.2, 1.6, .05, .07, C.coral), 0, 0, -.1, o); at(slab(1.1, 1.5, .13, .05, C.white, .01), .02, 0, 0, o);
+      const lines = [...Array(6)].map((_, i) => { const w = i === 5 ? .45 : .82, m = slab(w, .045, .012, .02, i ? C.grey : C.blue, .003); m.geometry.translate(w / 2, 0, 0); return at(m, -.36, .5 - i * .2, .085, o); });
+      const piv = at(new THREE.Group(), -.6, 0, .1, o), cov = at(slab(1.2, 1.6, .05, .07, C.coral), .6, 0, 0, piv);
+      at(slab(.72, .34, .02, .05, C.white, .006), 0, .3, .05, cov); [.08, -.02].forEach((y, i) => at(slab(i ? .3 : .46, .04, .01, .02, C.ink, .002), 0, .3 + y - .02, .068, cov));
+      for (let i = 0; i < 8; i++) { const r = at(new THREE.Mesh(new THREE.TorusGeometry(.1, .022, 10, 24), mat(C.ink)), -.6, .66 - i * .19, 0, o); r.rotation.x = Math.PI / 2; }
+      const pen = at(new THREE.Group(), 0, 0, 0, o); at(rod(.05, .85, C.lime), 0, .53, 0, pen); at(rod(.05, .13, C.ink, .004), 0, .04, 0, pen); at(rod(.052, .1, C.blue), 0, 1, 0, pen);
+      return (k, t, a) => {
+        piv.rotation.y = -ease(k) * 2.75; o.position.x = k * .42; o.scale.setScalar(1 - k * .24);
+        const n = Math.min(6, Math.max(0, a - .5) * 2.4); lines.forEach((l, i) => l.scale.x = Math.max(.001, Math.min(1, n - i)));
+        const li = Math.min(5, Math.floor(n)), w = li === 5 ? .45 : .82, f = Math.min(1, n - li);
+        const px = k > .5 ? -.36 + w * f : .78, py = k > .5 ? .5 - li * .2 : -.62; pen.position.x += (px - pen.position.x) * .25; pen.position.y += (py - pen.position.y) * .25; pen.position.z += ((k > .5 ? .12 : .1) - pen.position.z) * .2;
+        pen.rotation.z = -.5 * k; pen.rotation.x = .35 * k;
+      };
+    },
+    /* transcript and lens: grey lines turn into coloured themes */
+    g => {
+      at(slab(1.2, 1.55, .06, .08, C.white), -.12, .06, -.08, g);
+      const th = [C.blue, C.coral, C.blue, C.mint, C.coral, C.mint, C.blue], ws = [.9, .7, .82, .9, .55, .8, .62];
+      const ln = ws.map((w, i) => { const m = slab(w, .1, .02, .045, C.grey, .006); m.geometry.translate(w / 2, 0, 0); m.c0 = new THREE.Color(C.grey); m.c1 = new THREE.Color(th[i]); return at(m, -.57, .62 - i * .19, -.03, g); });
+      const lens = at(new THREE.Group(), .3, -.25, .28, g); lens.add(new THREE.Mesh(new THREE.TorusGeometry(.36, .06, 18, 60), mat(C.ink)));
+      const gl = new THREE.Mesh(new THREE.CircleGeometry(.35, 48), new THREE.MeshPhysicalMaterial({color: 0xbfe0ff, transparent: true, opacity: .32, roughness: .05, clearcoat: 1})); lens.add(gl);
+      const h = at(rod(.075, .62, C.lime), .47, -.47, 0, lens); h.rotation.z = Math.PI / 4; const h2 = at(rod(.05, .14, C.ink), .28, -.28, 0, lens); h2.rotation.z = Math.PI / 4;
+      return (k, t, a) => {
+        ln.forEach((l, i) => { const f = ease(k * 1.0 * (a * 1.6 - i * .35)); l.material.color.copy(l.c0).lerp(l.c1, f); l.position.z = -.03 + .05 * f; });
+        lens.position.x = .3 + k * (Math.sin(t * 1.3) * .3 - .32); lens.position.y = -.25 + k * (Math.cos(t * .8) * .42 + .22);
+      };
+    },
+    /* survey tablet: the answers get ticked */
+    g => {
+      at(slab(1.2, 1.75, .12, .14, C.ink, .03), 0, 0, 0, g); at(slab(1.04, 1.48, .02, .06, C.white, .006), 0, .02, .1, g);
+      const track = at(slab(.86, .07, .01, .03, C.grey, .003), 0, .62, .12, g), pr = slab(.86, .07, .012, .03, C.blue, .004); pr.geometry.translate(.43, 0, 0); at(pr, -.43, .62, .13, g);
+      const rows = [0, 1, 2, 3].map(i => {
+        const y = .34 - i * .3, box = at(slab(.18, .18, .03, .05, C.grey, .006), -.32, y, .125, g), w = [.5, .4, .54, .36][i], l = slab(w, .06, .01, .025, C.grey, .003); l.geometry.translate(w / 2, 0, 0); at(l, -.13, y, .12, g);
+        const tk = at(new THREE.Group(), -.32, y, .17, g), p1 = at(slab(.035, .075, .02, .01, C.white, .003), -.035, -.015, 0, tk), p2 = at(slab(.035, .14, .02, .01, C.white, .003), .022, .008, 0, tk); p1.rotation.z = .75; p2.rotation.z = -.65; return {box, tk, a: new THREE.Color(C.grey), b: new THREE.Color(C.mint)};
+      });
+      return (k, t, a) => {
+        rows.forEach((r, i) => { const f = k * ease((a - .3 - i * .55) * 3.5); r.box.material.color.copy(r.a).lerp(r.b, f); r.box.scale.setScalar(1 + Math.sin(f * Math.PI) * .35); r.tk.scale.setScalar(Math.max(.001, f)); r.tk.visible = f > .02; });
+        pr.scale.x = .06 + .94 * k * ease((a - .3) / 2.2);
+      };
+    },
+    /* bar chart: the bars rise and a trend line appears */
+    g => {
+      at(slab(1.6, .5, .1, .08, C.white, .03), 0, -.72, 0, g).rotation.x = Math.PI / 2;
+      const hs = [.5, .85, .68, 1.25], cs = [C.blue, C.mint, C.coral, C.lime];
+      const bs = hs.map((h, i) => { const m = slab(.26, 1, .26, .04, cs[i], .015); m.geometry.translate(0, .5, 0); return at(m, -.54 + i * .36, -.65, 0, g); });
+      const ds = hs.map((h, i) => at(ball(.07, C.ink), -.54 + i * .36, 0, 0, g));
+      const ls = [0, 1, 2].map(() => at(rod(.022, 1, C.ink), 0, 0, 0, g));
+      const up = new THREE.Vector3(0, 1, 0), v = new THREE.Vector3();
+      return (k, t, a) => {
+        bs.forEach((b, i) => { b.h = .3 + (hs[i] - .3) * k * ease((a - i * .18) * 1.8) + k * .03 * Math.sin(t * 2 + i); b.scale.y = b.h; ds[i].position.y = -.65 + b.h + .2; ds[i].scale.setScalar(Math.max(.001, k * ease((a - 1) * 2))); });
+        ls.forEach((l, i) => { v.subVectors(ds[i + 1].position, ds[i].position); const f = k * ease((a - 1.2 - i * .25) * 3), n = v.length(); l.scale.set(1, Math.max(.001, n * f), 1); l.position.copy(ds[i].position).addScaledVector(v, f / 2); l.quaternion.setFromUnitVectors(up, v.normalize()); l.visible = f > .01; });
+      };
+    }
+  ];
+  const hitM = new THREE.MeshBasicMaterial(), items = builders.map((b, i) => { const o = new THREE.Group(), g = new THREE.Group(); o.add(g); grp.add(o); const hit = new THREE.Mesh(new THREE.BoxGeometry(1.7, 2, 1), hitM); hit.visible = false; hit.idx = i; o.add(hit); return {o, g, hit, tick: b(g), k: 0, a: 0, h: 0, spin: 0, sv: 0, ph: i * 1.7, x: 0, y: 0, s: 1}; });
+  const wire = new THREE.Mesh(new THREE.IcosahedronGeometry(3.6, 1), new THREE.MeshBasicMaterial({color: 0x2f5bff, wireframe: true, transparent: true, opacity: .07}));
+  grp.add(wire);
+  const space = document.getElementById('labspace'), hlab = document.getElementById('hlabel'), home = document.getElementById('home');
+  const size1 = () => {
+    const w = c1.clientWidth, h = c1.clientHeight; if (!w || !h) return;
+    r1.setSize(w, h, false); cam1.aspect = w / h; cam1.updateProjectionMatrix();
+    const u = h / (2 * Math.tan(20 * Math.PI / 180) * 10), a = space.getBoundingClientRect(), b = c1.getBoundingClientRect();
+    const X = a.left - b.left, Y = a.top - b.top, cols = a.width > a.height * .95 ? 3 : 2, rows = 6 / cols, cw = a.width / cols, ch = a.height / rows;
+    items.forEach((it, i) => { const c = i % cols, r = Math.floor(i / cols); it.x = (X + cw * (c + .5) - w / 2) / u; it.y = -(Y + ch * (r + .5) + (cols === 2 ? (c ? .07 : -.07) * ch : (c === 1 ? .05 : -.05) * ch) - h / 2) / u; it.s = Math.min(cw / 1.95, ch / 2.35) / u; });
+    wire.position.set((X + a.width / 2 - w / 2) / u, -(Y + a.height / 2 - h / 2) / u, -2); wire.scale.setScalar(Math.min(1, a.width / u / 5));
+  };
+  const ro1 = new ResizeObserver(size1); ro1.observe(c1); ro1.observe(space); size1();
+  const ray = new THREE.Raycaster(), nd = new THREE.Vector2();
+  const pick = e => { const r = c1.getBoundingClientRect(); nd.set((e.clientX - r.left) / r.width * 2 - 1, 1 - (e.clientY - r.top) / r.height * 2); ray.setFromCamera(nd, cam1); const h = ray.intersectObjects(items.map(i => i.hit))[0]; return h ? h.object.idx : -1; };
+  let hov = -1, hd = null, hx = 0, hy = 0;
+  const setHov = i => { if (i === hov) return; if (hov >= 0) dockB[hov].classList.remove('hov'); hov = i; if (i >= 0) { dockB[i].classList.add('hov'); hlab.textContent = lab[i].n; } hlab.style.opacity = i >= 0 ? 1 : 0; c1.style.cursor = i >= 0 ? 'pointer' : 'default'; ringC.classList.toggle('big', i >= 0); };
+  c1.addEventListener('pointerdown', e => { const i = pick(e); if (i < 0) return; hd = {i, x: e.clientX, m: 0}; c1.setPointerCapture(e.pointerId); });
+  c1.addEventListener('pointermove', e => { if (hd) { const dx = e.clientX - hd.x; hd.x = e.clientX; hd.m += Math.abs(dx); if (hd.m > 6) { items[hd.i].sv = dx * .012; items[hd.i].spin += dx * .012; } } else if (e.pointerType === 'mouse') setHov(pick(e)); });
+  c1.addEventListener('pointerup', () => { if (hd && hd.m <= 6) setLab(hd.i, !labOn[hd.i]); hd = null; });
+  c1.addEventListener('pointercancel', () => hd = null); c1.addEventListener('pointerleave', () => setHov(-1));
+  dockB.forEach((b, i) => { b.addEventListener('focus', () => setHov(i)); b.addEventListener('blur', () => setHov(-1)); });
+  addEventListener('pointermove', e => { hx = e.clientX / innerWidth - .5; hy = e.clientY / innerHeight - .5; }, {passive: true});
+  const v1 = visibleOf(c1), t0 = performance.now(), pv = new THREE.Vector3(); let last = 0;
+  tickHero = now => {
+    if (!v1.v) return;
+    const t = (now - t0) / 1000, dt = Math.min(.05, Math.max(0, t - last)), m = reduce ? 0 : 1; last = t;
+    items.forEach((it, i) => {
+      const on = labOn[i] ? 1 : 0; it.k += (on - it.k) * (reduce ? 1 : 1 - Math.exp(-dt * 6)); it.a = on ? (reduce ? 9 : it.a + dt) : it.k < .05 ? 0 : it.a;
+      it.h += ((hov === i ? 1 : 0) - it.h) * .15;
+      if (!hd || hd.i !== i) { it.spin += it.sv; it.sv *= .95; const full = Math.round(it.spin / (2 * Math.PI)) * 2 * Math.PI; it.spin += (full - it.spin) * .03; }
+      const sw = m * (1 - it.k * .6);
+      it.o.position.set(it.x, it.y + Math.sin(t * .9 + it.ph) * .07 * m, it.k * .4); it.o.scale.setScalar(it.s * (1 + it.k * .08 + it.h * .08));
+      it.g.rotation.set(.16 + Math.sin(t * .6 + it.ph) * .1 * sw + hy * .3, -.32 + Math.sin(t * .5 + it.ph * 2) * .3 * sw + hx * .5 + it.spin, -.06 * (1 - it.k));
+      it.tick(it.k, t * m, it.a);
+    });
+    wire.rotation.y = t * .05 * m; wire.rotation.x = t * .03 * m;
+    if (hov >= 0) { const it = items[hov]; pv.set(it.x, it.y + 1.12 * it.s, 0).project(cam1); hlab.style.transform = `translate(${(pv.x + 1) / 2 * c1.clientWidth}px,${(1 - pv.y) / 2 * c1.clientHeight}px) translate(-50%,-50%)`; }
+    r1.render(s1, cam1);
+  };
+  }
 
-        // Accordion (Field Log) Logic
-        function toggleAccordion(clickedCard) {
-            const allCards = document.querySelectorAll('.accordion-card');
-            
-            allCards.forEach(card => {
-                const content = card.querySelector('.accordion-content');
-                const iconPlus = card.querySelector('.icon-plus');
-                const iconMinus = card.querySelector('.icon-minus');
-                const titleText = card.querySelector('.title-text');
-                const instText = card.querySelector('.inst-text');
-                const dateText = card.querySelector('.date-text');
-                const idxNum = card.querySelector('.idx-number');
-                const iconWrapper = card.querySelector('.icon-wrapper');
+  /* district map of Bangladesh */
+  const c2 = document.getElementById('bd'), labs = document.getElementById('glabs'), tip = document.getElementById('mtip');
+  const r2 = new THREE.WebGLRenderer({canvas: c2, antialias: true, alpha: true});
+  r2.setPixelRatio(Math.min(devicePixelRatio, 2));
+  r2.shadowMap.enabled = true; r2.shadowMap.type = THREE.PCFSoftShadowMap;
+  const s2 = new THREE.Scene(), cam2 = new THREE.PerspectiveCamera(34, 1, .05, 60);
+  const tiltG = new THREE.Group(), yawG = new THREE.Group(), land = new THREE.Group();
+  tiltG.add(yawG); yawG.add(land); s2.add(tiltG);
+  s2.add(new THREE.HemisphereLight(0xffffff, 0xc9d4f2, .62));
+  const sun = new THREE.DirectionalLight(0xffffff, .46);
+  sun.position.set(-4, 5, 7); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); sun.shadow.radius = 5; sun.shadow.bias = -.002;
+  Object.assign(sun.shadow.camera, {left: -5, right: 5, top: 5, bottom: -5, near: 1, far: 20}); s2.add(sun);
+  const kx = Math.cos(23.7 * Math.PI / 180), xy = (lat, lon) => new THREE.Vector2((lon - 90.35) * kx, lat - 23.65);
+  const modern = {Chittagong: 'Chattogram', Comilla: 'Cumilla', Jessore: 'Jashore', Bogra: 'Bogura', Barisal: 'Barishal', Nawabganj: 'Chapai Nawabganj', Brahamanbaria: 'Brahmanbaria', Jhalokati: 'Jhalokathi', Maulvibazar: 'Moulvibazar'};
+  const soft = [0xb9c7ea, 0xa9bae4, 0xc6d1ef, 0xb1c1e7];
+  const LOW = .1, HIGH = .34;
+  const dists = (window.BD || []).map((d, i) => {
+    const pi = places.findIndex(p => p.d === d.n), shapes = d.p.map(r => new THREE.Shape(r.map(q => xy(q[1], q[0]))));
+    const top = pi < 0 ? soft[i % 4] : new THREE.Color(places[pi].c).getHex();
+    const g = new THREE.ExtrudeGeometry(shapes, {depth: 1, bevelEnabled: false});
+    const m = new THREE.Mesh(g, [new THREE.MeshLambertMaterial({color: top}), new THREE.MeshLambertMaterial({color: new THREE.Color(top).multiplyScalar(pi < 0 ? .84 : .68)})]);
+    m.castShadow = m.receiveShadow = true;
+    const edge = new THREE.LineBasicMaterial({color: 0xffffff});
+    d.p.forEach(r => { const l = new THREE.LineLoop(new THREE.BufferGeometry().setFromPoints(r.map(q => { const v = xy(q[1], q[0]); return new THREE.Vector3(v.x, v.y, 1.002); })), edge); m.add(l); });
+    m.scale.z = .001; land.add(m);
+    g.computeBoundingBox();
+    const o = {m, pi, name: modern[d.n] || d.n, hover: 0, delay: pi < 0 ? (3.2 - g.boundingBox.max.y) * .09 : 1 + pi * .18, c: g.boundingBox.getCenter(new THREE.Vector3())};
+    m.userData.o = o; return o;
+  });
+  const floor = new THREE.Mesh(new THREE.PlaneGeometry(14, 14), new THREE.ShadowMaterial({opacity: .13})); floor.position.z = -.01; floor.receiveShadow = true; land.add(floor);
+  const mkLab = (t, cls) => { const e = document.createElement('div'); e.className = 'glab ' + cls; e.textContent = t; e.style.opacity = 0; labs.appendChild(e); return e; };
+  const pins = [];
+  places.forEach((p, i) => {
+    p.o = dists.find(o => o.pi === i); p.lab = mkLab(p.n, '');
+    p.pins.forEach(([n, la, lo], k) => {
+      const v = xy(la, lo), dot = new THREE.Mesh(new THREE.SphereGeometry(.022, 16, 16), new THREE.MeshBasicMaterial({color: 0x0d1426}));
+      dot.position.set(v.x, v.y, HIGH + .02); dot.visible = false; land.add(dot); pins.push({i, dot, lab: mkLab(n, 'pin'), left: ['Chattogram City', 'Sitakunda', 'Hathazari', 'Chilmari'].includes(n)});
+    });
+  });
+  const mids = places.map(p => { const v = xy(p.pins[0][1], p.pins[0][2]); return new THREE.Vector3(v.x, v.y, HIGH); });
+  const arcs = mids.slice(1).map((to, i) => {
+    const mid = mids[0].clone().add(to).multiplyScalar(.5); mid.z = .5 + mids[0].distanceTo(to) * .42;
+    const curve = new THREE.QuadraticBezierCurve3(mids[0], mid, to), g = new THREE.TubeGeometry(curve, 60, .011, 6);
+    const line = new THREE.Mesh(g, new THREE.MeshBasicMaterial({color: 0x0d1426})); g.setDrawRange(0, 0); land.add(line);
+    const spark = new THREE.Mesh(new THREE.SphereGeometry(.045, 14, 14), new THREE.MeshBasicMaterial({color: 0x2f5bff})); land.add(spark);
+    return {g, n: g.index.count, line, curve, spark, off: i * .3};
+  });
+  const HOME = {x: 0, y: -.22, z: 1, yaw: -.18}, cv = {x: 0, y: -.22, z: 1, yaw: -.18}, tv = {...HOME};
+  let act = -1, over = null, mt0 = null, base2 = 11, moved = 0;
+  const cards = [...document.querySelectorAll('.place')];
+  const setAct = i => { act = i; cards.forEach((e, k) => { e.classList.toggle('on', k === i); e.setAttribute('aria-expanded', k === i); }); };
+  const fly = i => { const p = places[i], n = p.pins.length, a = p.pins.reduce((s, q) => { const v = xy(q[1], q[2]); s.x += v.x / n; s.y += v.y / n; return s; }, {x: 0, y: 0}); setAct(i); Object.assign(tv, {x: a.x, y: a.y, z: p.z, yaw: 0}); };
+  const whole = () => { setAct(-1); Object.assign(tv, HOME); };
+  const zoomBy = f => { tv.z = Math.min(7, Math.max(1, tv.z * f)); if (tv.z <= 1.02) whole(); };
+  cards.forEach((e, i) => e.addEventListener('click', () => { if (act === i) { whole(); return; } fly(i); if (innerWidth <= 860) c2.scrollIntoView({block: 'center', behavior: reduce ? 'auto' : 'smooth'}); }));
+  document.getElementById('zin').addEventListener('click', () => zoomBy(1.5));
+  document.getElementById('zout').addEventListener('click', () => zoomBy(1 / 1.5));
+  document.getElementById('zre').addEventListener('click', whole);
+  const ray = new THREE.Raycaster(), nd = new THREE.Vector2();
+  const pick = e => { const r = c2.getBoundingClientRect(); nd.set((e.clientX - r.left) / r.width * 2 - 1, 1 - (e.clientY - r.top) / r.height * 2); ray.setFromCamera(nd, cam2); const h = ray.intersectObjects(dists.map(o => o.m))[0]; return h ? h.object.userData.o : null; };
+  const ptr = new Map(); let pinch = 0;
+  const gap = () => { const [a, b] = [...ptr.values()]; return Math.hypot(a.x - b.x, a.y - b.y); };
+  c2.addEventListener('pointerdown', e => { ptr.set(e.pointerId, {x: e.clientX, y: e.clientY}); if (ptr.size === 1) moved = 0; c2.setPointerCapture(e.pointerId); if (ptr.size === 2) { pinch = gap(); moved = 99; } });
+  c2.addEventListener('pointermove', e => {
+    const q = ptr.get(e.pointerId);
+    if (!q) { over = e.pointerType === 'mouse' ? pick(e) : null; if (over) { const r = c2.getBoundingClientRect(); tip.textContent = over.name; tip.style.transform = `translate(${e.clientX - r.left + 14}px,${e.clientY - r.top - 36}px)`; } tip.style.opacity = over ? 1 : 0; return; }
+    const dx = e.clientX - q.x, dy = e.clientY - q.y; q.x = e.clientX; q.y = e.clientY; moved += Math.abs(dx) + Math.abs(dy); tip.style.opacity = 0;
+    if (ptr.size === 2) { const g = gap(); if (pinch) zoomBy(g / pinch); pinch = g; return; }
+    if (tv.z < 1.25) { tv.yaw = cv.yaw = Math.max(-1.3, Math.min(1.3, cv.yaw + dx * .006)); return; }
+    const u = 2 * (base2 / cv.z) * Math.tan(17 * Math.PI / 180) / c2.clientHeight, px = dx * u, py = -dy * u / Math.cos(.75), c = Math.cos(-cv.yaw), s = Math.sin(-cv.yaw);
+    tv.x = cv.x = Math.max(-2.4, Math.min(2.4, cv.x - (px * c - py * s))); tv.y = cv.y = Math.max(-3.1, Math.min(3.1, cv.y - (px * s + py * c)));
+  });
+  const lift = e => { if (!ptr.delete(e.pointerId)) return; pinch = 0; if (e.type === 'pointerup' && moved < 6 && !ptr.size) { const o = pick(e); if (o && o.pi >= 0) fly(o.pi); } };
+  c2.addEventListener('pointerup', lift); c2.addEventListener('pointercancel', lift);
+  c2.addEventListener('pointerleave', () => { over = null; tip.style.opacity = 0; });
+  c2.addEventListener('dblclick', () => zoomBy(1.6));
+  c2.addEventListener('wheel', e => { if (!e.ctrlKey && !e.metaKey) return; e.preventDefault(); zoomBy(Math.exp(-e.deltaY * .006)); }, {passive: false});
+  const size2 = () => { const w = c2.clientWidth, h = c2.clientHeight; if (!w || !h) return; r2.setSize(w, h, false); cam2.aspect = w / h; cam2.updateProjectionMatrix(); base2 = Math.max(9.4, 8 / cam2.aspect); };
+  new ResizeObserver(size2).observe(c2); size2();
+  const v2 = visibleOf(c2), tmp = new THREE.Vector3();
+  const put = (lab, x, y, z, show, left) => {
+    tmp.set(x, y, z); land.localToWorld(tmp); tmp.project(cam2);
+    const w = c2.clientWidth, h = c2.clientHeight, sx = (tmp.x + 1) / 2 * w, sy = (1 - tmp.y) / 2 * h, inside = sx > 0 && sx < w && sy > 0 && sy < h;
+    lab.style.transform = left ? `translate(${sx - 10}px,${sy}px) translate(-100%,-50%)` : `translate(${sx + 10}px,${sy}px) translateY(-50%)`;
+    lab.style.opacity = show && inside ? 1 : 0;
+  };
+  tickMap = now => {
+    if (!v2.v) return;
+    if (mt0 === null) mt0 = now;
+    const t = (now - mt0) / 1000, e = reduce ? 1 : .08;
+    for (const k of ['x', 'y', 'z', 'yaw']) cv[k] += (tv[k] - cv[k]) * e;
+    const sway = reduce || ptr.size ? 0 : Math.sin(t * .4) * .05 / cv.z;
+    tiltG.rotation.x = -.75; yawG.rotation.z = cv.yaw + sway; land.position.set(-cv.x, -cv.y, 0);
+    cam2.position.set(0, 0, base2 / cv.z + .3);
+    const near = cv.z > 1.9, flat = 1 / (1 + (cv.z - 1) * .4);
+    dists.forEach(o => {
+      const k = reduce ? 1 : Math.min(1, Math.max(0, (t - o.delay) / .9)), ez = 1 - (1 - k) ** 3;
+      o.hover += ((o === over || (o.pi >= 0 && o.pi === act) ? 1 : 0) - o.hover) * (reduce ? 1 : .15);
+      o.m.scale.z = Math.max(.001, ez * (o.pi < 0 ? LOW : HIGH) + (o.pi === act ? 0 : o.hover * .09)) * (reduce ? 1 : flat);
+    });
+    const ready = reduce || t > 1.9;
+    places.forEach((p, i) => put(p.lab, p.o.c.x, p.o.c.y, HIGH, ready && !near, i === 2));
+    pins.forEach(p => { const on = ready && near && (act === -1 || act === p.i); p.dot.visible = on; p.dot.position.z = HIGH * (reduce ? 1 : flat) + .01; p.dot.scale.setScalar(2.4 / cv.z); put(p.lab, p.dot.position.x, p.dot.position.y, p.dot.position.z, on, p.left); });
+    arcs.forEach(a => { const k = reduce ? 1 : Math.min(1, Math.max(0, (t - 1.9 - a.off) / 1.2)); a.line.visible = !near; a.g.setDrawRange(0, Math.floor(k * a.n / 36) * 36); a.spark.visible = k === 1 && !near && !reduce; a.spark.position.copy(a.curve.getPoint((t * .28 + a.off) % 1)); });
+    r2.render(s2, cam2);
+  };
+} else { document.getElementById('shapes').style.display = 'none'; }
 
-                if (card === clickedCard) {
-                    const isOpen = content.classList.contains('open');
-                    if (isOpen) {
-                        // Close it
-                        content.classList.remove('open');
-                        card.classList.remove('border-teal-500', 'shadow-2xl', 'shadow-teal-600/10');
-                        card.classList.add('border-slate-200');
-                        
-                        iconPlus.classList.remove('hidden');
-                        iconMinus.classList.add('hidden');
-                        
-                        // Revert text colors
-                        titleText.classList.remove('text-slate-900');
-                        titleText.classList.add('text-slate-700');
-                        instText.classList.remove('text-teal-600');
-                        instText.classList.add('text-slate-400');
-                        dateText.classList.remove('text-teal-800');
-                        dateText.classList.add('text-slate-400');
-                        idxNum.classList.remove('text-teal-600');
-                        idxNum.classList.add('text-slate-300');
-                        iconWrapper.classList.remove('border-teal-500', 'text-teal-600');
-                        iconWrapper.classList.add('border-slate-200', 'text-slate-300');
-
-                    } else {
-                        // Open it
-                        content.classList.add('open');
-                        card.classList.remove('border-slate-200');
-                        card.classList.add('border-teal-500', 'shadow-2xl', 'shadow-teal-600/10');
-                        
-                        iconPlus.classList.add('hidden');
-                        iconMinus.classList.remove('hidden');
-                        
-                        // Active text colors
-                        titleText.classList.remove('text-slate-700');
-                        titleText.classList.add('text-slate-900');
-                        instText.classList.remove('text-slate-400');
-                        instText.classList.add('text-teal-600');
-                        dateText.classList.remove('text-slate-400');
-                        dateText.classList.add('text-teal-800');
-                        idxNum.classList.remove('text-slate-300');
-                        idxNum.classList.add('text-teal-600');
-                        iconWrapper.classList.remove('border-slate-200', 'text-slate-300');
-                        iconWrapper.classList.add('border-teal-500', 'text-teal-600');
-                    }
-                } else {
-                    // Close all others
-                    content.classList.remove('open');
-                    card.classList.remove('border-teal-500', 'shadow-2xl', 'shadow-teal-600/10');
-                    card.classList.add('border-slate-200');
-                    
-                    iconPlus.classList.remove('hidden');
-                    iconMinus.classList.add('hidden');
-
-                    titleText.classList.remove('text-slate-900');
-                    titleText.classList.add('text-slate-700');
-                    instText.classList.remove('text-teal-600');
-                    instText.classList.add('text-slate-400');
-                    dateText.classList.remove('text-teal-800');
-                    dateText.classList.add('text-slate-400');
-                    idxNum.classList.remove('text-teal-600');
-                    idxNum.classList.add('text-slate-300');
-                    iconWrapper.classList.remove('border-teal-500', 'text-teal-600');
-                    iconWrapper.classList.add('border-slate-200', 'text-slate-300');
-                }
-            });
-        }
-    </script>
+/* ---------- loop ---------- */
+const loop = now => {
+  rx += (mxp - rx) * .18; ry += (myp - ry) * .18; ringC.style.transform = `translate(${rx}px,${ry}px) translate(-50%,-50%)`;
+  tickHero(now); tickMap(now); drawWorld(now); drawSphere(); drawRing();
+  requestAnimationFrame(loop);
+};
+requestAnimationFrame(loop);
+}
+</script>
 </body>
 </html>
