@@ -158,19 +158,27 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:7
 </div></section>
 
 <style>
-#quote{padding:90px 0 100px}
-#quote blockquote{margin:0;max-width:1120px;font:900 clamp(32px,5.4vw,70px)/1.12 Archivo,sans-serif;letter-spacing:-.025em}
-#quote .q{display:block;width:clamp(52px,6vw,78px);height:auto;fill:var(--blue);margin-bottom:22px}
+#quote{padding:80px 0 90px}
+#quote blockquote{margin:0;max-width:1120px;font:900 clamp(31px,4.8vw,62px)/1.12 Archivo,sans-serif;letter-spacing:-.025em}
+#quote .q{display:block;width:clamp(46px,5vw,62px);height:auto;fill:var(--blue);margin:6px 0 18px}
 #quote .w{display:inline-block;opacity:.14;transform:translateY(.18em);transition:opacity .45s,transform .45s cubic-bezier(.2,.8,.2,1)}
 #quote .w.on{opacity:1;transform:none}
 #quote .w b{font-weight:900;padding:0 .1em;background:linear-gradient(var(--c),var(--c)) 0 0/0 100% no-repeat;transition:background-size .7s .15s cubic-bezier(.2,.8,.2,1),color .4s .2s}
 #quote .w.on b{background-size:100% 100%}
 #quote .w.on b.bl{color:#fff}
+#quote figure{margin:0}
+#quote .by{display:flex;align-items:center;gap:18px;margin-top:38px;opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s cubic-bezier(.2,.8,.2,1)}
+#quote .by.on{opacity:1;transform:none}
+#quote .by i{flex:none;width:88px;height:88px;border-radius:50%;background:url(photo.jpg) 50% 9%/200% auto no-repeat;border:4px solid #fff;box-shadow:0 0 0 3px var(--lime),0 18px 30px -18px rgba(13,20,38,.6)}
+#quote .by b{display:block;font:800 clamp(20px,2.2vw,26px)/1.2 Archivo,sans-serif}
+#quote .by span{color:var(--mute);font-size:16px}
 </style>
-<section id="quote"><div class="wrap">
+<section id="quote"><div class="wrap"><figure>
+  <span class="kicker">In my own words</span>
   <svg class="q" viewBox="0 0 48 34" aria-hidden="true"><path d="M0 34V19C0 8 6 1.500 17 0l2 6C13 7.500 10 10.500 10 15h9v19zM27 34V19C27 8 33 1.500 44 0l2 6c-6 1.500-9 4.500-9 9h9v19z"/></svg>
   <blockquote id="qtext">Sociology is the art of *listening* to narratives; Research is the science of making them _indisputable_.</blockquote>
-</div></section>
+  <figcaption class="by" id="qby"><i></i><div><b>Md Shihab Babu</b><span>Sociology researcher, University of Chittagong</span></div></figcaption>
+</figure></div></section>
 
 <style>
 .about{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:70px;align-items:center}
@@ -751,8 +759,8 @@ addEventListener('scroll', () => {
 /* ---------- quote: words light up while scrolling ---------- */
 const qt = document.getElementById('qtext');
 qt.innerHTML = qt.textContent.trim().split(/\s+/).map(w => `<span class="w">${esc(w).replace(/\*(.+)\*/, '<b style="--c:var(--lime)">$1</b>').replace(/_(.+)_/, '<b class="bl" style="--c:var(--blue)">$1</b>')}</span>`).join(' ');
-const qw = [...qt.children];
-const litQuote = () => { const r = qt.getBoundingClientRect(), k = reduce ? 1 : (innerHeight * .92 - r.top) / (innerHeight * .5); qw.forEach((w, i) => w.classList.toggle('on', k * qw.length > i)); };
+const qw = [...qt.children], qby = document.getElementById('qby');
+const litQuote = () => { const r = qt.getBoundingClientRect(), k = reduce ? 1 : (innerHeight * .92 - r.top) / (innerHeight * .5); qw.forEach((w, i) => w.classList.toggle('on', k * qw.length > i)); qby.classList.toggle('on', k >= 1); };
 addEventListener('scroll', litQuote, {passive: true}); addEventListener('resize', litQuote); litQuote();
 
 /* ---------- flips ---------- */
