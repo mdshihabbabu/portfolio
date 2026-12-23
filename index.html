@@ -77,7 +77,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:7
 #shapes{position:absolute;inset:0;width:100%;height:100%;z-index:1;cursor:grab;touch-action:pan-y}
 .hero{position:relative;width:100%;z-index:2;pointer-events:none;padding-top:100px;padding-bottom:70px}
 .hero .btns a{pointer-events:auto}
-.hero h1{font-size:clamp(40px,min(7.8vw,22vh),119px);font-weight:900;text-transform:uppercase;line-height:.86;letter-spacing:-.04em}
+.hero h1{font-size:clamp(40px,min(7.3vw,22vh),102px);font-weight:900;text-transform:uppercase;line-height:.86;letter-spacing:-.04em}
 .hero h1 .ln{display:block;overflow:hidden;padding-bottom:.04em}
 .hero h1 .ch{display:inline-block;transform:translateY(110%) rotate(8deg);animation:up .9s cubic-bezier(.2,.8,.2,1) forwards}
 .hero h1 .hl{background:var(--lime);padding:0 .06em;display:inline-block}
@@ -109,7 +109,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:7
 .lhint{align-self:center;display:flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:var(--blue)}
 .gtog:focus-visible,.sk:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 #hlabel{position:absolute;left:0;top:0;z-index:4;pointer-events:none;background:var(--ink);color:#fff;font-weight:700;font-size:13px;padding:5px 12px;border-radius:99px;opacity:0;transition:opacity .2s;white-space:nowrap}
-@media(max-height:740px) and (min-width:861px){.hero{padding-top:84px;padding-bottom:44px}.hero h1{font-size:min(7.8vw,19vh)}.tag{margin-bottom:14px}.role{margin:18px 0 20px;font-size:19px}.lab{top:80px;bottom:36px}.lcard{padding:10px 16px;min-height:92px}.lcard p{margin-top:5px;font-size:14px}.scroll-hint{display:none}}
+@media(max-height:740px) and (min-width:861px){.hero{padding-top:84px;padding-bottom:44px}.hero h1{font-size:min(7.3vw,19vh,102px)}.tag{margin-bottom:14px}.role{margin:18px 0 20px;font-size:19px}.lab{top:80px;bottom:36px}.lcard{padding:10px 16px;min-height:92px}.lcard p{margin-top:5px;font-size:14px}.scroll-hint{display:none}}
 @media(max-width:860px){#home{flex-direction:column;align-items:stretch;padding-bottom:40px}.hero{padding-bottom:28px;width:100%}.hero h1{font-size:min(14.2vw,108px)}.logo{font-size:17px;gap:8px}.lab{position:relative;inset:auto;right:auto;top:auto;bottom:auto;width:auto;margin:0 20px}#labspace{flex:none;height:360px}.scroll-hint{display:none}}
 </style>
 <section id="home">
@@ -155,6 +155,21 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:7
   <div class="stat glass reveal"><b><i class="count" data-to="25">0</i></b><span>enumerators supervised in Rohingya camps</span></div>
   <div class="stat glass reveal"><b><i class="count" data-to="12">0</i><em>+</em></b><span>field missions and research projects</span></div>
   <div class="stat glass reveal"><b><i class="count" data-to="6">0</i></b><span>international organisations, from UNICEF to ESCP Berlin</span></div>
+</div></section>
+
+<style>
+#quote{padding:90px 0 100px}
+#quote blockquote{margin:0;max-width:1120px;font:900 clamp(32px,5.4vw,70px)/1.12 Archivo,sans-serif;letter-spacing:-.025em}
+#quote .q{display:block;width:clamp(52px,6vw,78px);height:auto;fill:var(--blue);margin-bottom:22px}
+#quote .w{display:inline-block;opacity:.14;transform:translateY(.18em);transition:opacity .45s,transform .45s cubic-bezier(.2,.8,.2,1)}
+#quote .w.on{opacity:1;transform:none}
+#quote .w b{font-weight:900;padding:0 .1em;background:linear-gradient(var(--c),var(--c)) 0 0/0 100% no-repeat;transition:background-size .7s .15s cubic-bezier(.2,.8,.2,1),color .4s .2s}
+#quote .w.on b{background-size:100% 100%}
+#quote .w.on b.bl{color:#fff}
+</style>
+<section id="quote"><div class="wrap">
+  <svg class="q" viewBox="0 0 48 34" aria-hidden="true"><path d="M0 34V19C0 8 6 1.500 17 0l2 6C13 7.500 10 10.500 10 15h9v19zM27 34V19C27 8 33 1.500 44 0l2 6c-6 1.500-9 4.500-9 9h9v19z"/></svg>
+  <blockquote id="qtext">Sociology is the art of *listening* to narratives; Research is the science of making them _indisputable_.</blockquote>
 </div></section>
 
 <style>
@@ -732,6 +747,13 @@ addEventListener('scroll', () => {
   bar.style.width = (h > 0 ? scrollY / h * 100 : 0) + '%';
   moveWork();
 }, {passive: true});
+
+/* ---------- quote: words light up while scrolling ---------- */
+const qt = document.getElementById('qtext');
+qt.innerHTML = qt.textContent.trim().split(/\s+/).map(w => `<span class="w">${esc(w).replace(/\*(.+)\*/, '<b style="--c:var(--lime)">$1</b>').replace(/_(.+)_/, '<b class="bl" style="--c:var(--blue)">$1</b>')}</span>`).join(' ');
+const qw = [...qt.children];
+const litQuote = () => { const r = qt.getBoundingClientRect(), k = reduce ? 1 : (innerHeight * .92 - r.top) / (innerHeight * .5); qw.forEach((w, i) => w.classList.toggle('on', k * qw.length > i)); };
+addEventListener('scroll', litQuote, {passive: true}); addEventListener('resize', litQuote); litQuote();
 
 /* ---------- flips ---------- */
 document.querySelectorAll('.flip').forEach(el => {
